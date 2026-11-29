@@ -19,4 +19,4 @@ Changes from the original: skills renamed with the `mkt-` prefix; descriptions s
 
 ## Change the line-up
 
-Owners, scope notes and the bench list are in `assignments.json`. Edit it and rebuild.
+Owners, scope notes and the bench list are recorded in `assignments.json`. To change them, edit the matching skill's description (or move its folder to or from `skills/marketingskills/bench/`), update the tables in `skills/marketingskills/SKILL.md`, and re-zip the folder as `become-marketing.plugin`.
