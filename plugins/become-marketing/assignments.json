@@ -1,0 +1,174 @@
+{
+  "active": {
+    "ab-testing": {
+      "owners": "Tessa (Test Planner)",
+      "scope": "One simple test at a time on pages, emails and offers."
+    },
+    "ad-creative": {
+      "owners": "Valentina, Pierce",
+      "scope": "Paid ad creative only. Organic Reels belong to /ig-viral."
+    },
+    "ads": {
+      "owners": "Pierce, Maxine",
+      "scope": "Plans and drafts only. No campaign launches and no money is spent without Jani's yes."
+    },
+    "ai-seo": {
+      "owners": "Saint, Lyric",
+      "scope": "Blog and website visibility in AI answers."
+    },
+    "analytics": {
+      "owners": "Iris, Dex",
+      "scope": "Tracking setup and whether a number is calculated right."
+    },
+    "attribution": {
+      "owners": "Faye, Iris",
+      "scope": "Which channel really drives sales."
+    },
+    "co-marketing": {
+      "owners": "Reginald, Brooke",
+      "scope": "Collabs and joint campaigns with other creators and brands."
+    },
+    "cold-email": {
+      "owners": "Odette, Orion",
+      "scope": "Podcast, press, brand and side-hustle client outreach. Drafts only."
+    },
+    "community-marketing": {
+      "owners": "Camille",
+      "scope": "Comment and DM community care, the Facebook group, the Girls Room."
+    },
+    "competitor-profiling": {
+      "owners": "Mercer",
+      "scope": "Dated, sourced profiles of the women winning in her field. Structure only, never their words."
+    },
+    "content-strategy": {
+      "owners": "Celeste (Blog), Jett (YouTube)",
+      "scope": "Blog and YouTube planning only. Instagram planning belongs to /ig-plan and the playbook."
+    },
+    "conversion-tracking": {
+      "owners": "Pierce, Dex",
+      "scope": "Conversion tracking for Shopify, Stan and ads."
+    },
+    "copy-editing": {
+      "owners": "Cassius, Fallon, Uma",
+      "scope": "Editing email, page and product copy. Then /ig-human, then Vera."
+    },
+    "copywriting": {
+      "owners": "Atlas (Website Architect), Uma, Sasha",
+      "scope": "Landing, product and sales page copy only. Reels, captions and carousels belong to /ig-viral."
+    },
+    "cro": {
+      "owners": "Faye, Atlas (Website Architect), Sasha",
+      "scope": "Why a page, Stan store or checkout is not converting."
+    },
+    "customer-research": {
+      "owners": "Mercer, Penelope",
+      "scope": "What her comments, DMs, reviews and replies really say."
+    },
+    "emails": {
+      "owners": "Lena, Elodie, Cassius, Fallon",
+      "scope": "Klaviyo and Kit flows and campaigns. Drafts only, nothing sent without Jani's yes."
+    },
+    "events": {
+      "owners": "Evangeline, Imani",
+      "scope": "Events, speaking, webinars and workshops."
+    },
+    "influencer-marketing": {
+      "owners": "Brooke, Sienna, Maya",
+      "scope": "Read from the creator's side of the table: how brands pick, brief and pay creators, to price and negotiate her deals."
+    },
+    "launch": {
+      "owners": "Kwame, Delphine, Ava",
+      "scope": "Product and offer launches, waitlist to launch window."
+    },
+    "lead-magnets": {
+      "owners": "Finnegan, Lena",
+      "scope": "Freebies and ManyChat keyword opt-ins."
+    },
+    "link-building": {
+      "owners": "Saint",
+      "scope": "Backlinks and mentions for the blog and becomeco.shop."
+    },
+    "marketing-council": {
+      "owners": "Iris, Ava",
+      "scope": "Several expert takes on one marketing decision, then one committed call."
+    },
+    "marketing-ideas": {
+      "owners": "Maxine, Opal",
+      "scope": "Growth ideas. Written for software products, so translate to her creator and side-hustle offers."
+    },
+    "marketing-loops": {
+      "owners": "Nova, Ava",
+      "scope": "Recurring marketing jobs run on a schedule."
+    },
+    "marketing-plan": {
+      "owners": "Ava, Maxine",
+      "scope": "Full marketing plan, broken into small dated steps."
+    },
+    "marketing-psychology": {
+      "owners": "Valentina, Maya",
+      "scope": "Why buyers behave as they do. Honest use only, no fake urgency."
+    },
+    "offers": {
+      "owners": "Maya, Finnegan",
+      "scope": "Runs alongside /offer-builder VALUE-EQ in chief-revenue-officer, which stays the required gate."
+    },
+    "popups": {
+      "owners": "Sasha, Finnegan",
+      "scope": "Popups and bars on becomeco.shop. Drafts only."
+    },
+    "pricing": {
+      "owners": "Maya, Finnegan",
+      "scope": "Pricing and packaging. Price changes need Jani's yes."
+    },
+    "prospecting": {
+      "owners": "Orion, Leighton, Rhea",
+      "scope": "Finding and qualifying podcasts, brands, press and side-hustle clients."
+    },
+    "public-relations": {
+      "owners": "Scarlette, Rowan",
+      "scope": "Press, podcasts and media coverage. Nothing sent without Jani's yes."
+    },
+    "referrals": {
+      "owners": "Finnegan, Camille",
+      "scope": "Referral and word-of-mouth programs. No affiliate-only brand deals (her rule)."
+    },
+    "reverse-engineer-marketing": {
+      "owners": "Mercer",
+      "scope": "How another creator or company grew, dated and sourced."
+    },
+    "sales-enablement": {
+      "owners": "Margot, Opal",
+      "scope": "Media kit, one-pagers and side-hustle sales collateral."
+    },
+    "schema": {
+      "owners": "Saint",
+      "scope": "Schema markup for the blog and shop."
+    },
+    "seo-audit": {
+      "owners": "Saint",
+      "scope": "SEO audit for any of her domains."
+    },
+    "site-architecture": {
+      "owners": "Atlas (Website Architect), Saint",
+      "scope": "Which pages a site needs and where things live."
+    }
+  },
+  "bench": {
+    "aso": "App Store listings. She has no app.",
+    "churn-prevention": "Subscription cancel flows. Wake it up when the weekly Zoom membership is live.",
+    "competitors": "Builds 'X vs Y' comparison pages for software. No such pages in her business today.",
+    "directory-submissions": "Startup and SaaS directories. Not her channels.",
+    "free-tools": "Building software tools as marketing. Not on her plan.",
+    "image": "Clashes with Brand & Visual Design, carousel-designer and her design system.",
+    "onboarding": "In-app activation. She has no app.",
+    "paywalls": "In-app upgrade screens. She has no app.",
+    "product-marketing": "Asks her to rebuild context she already gave. Her context lives in creator-os-playbook and Become OS.",
+    "programmatic-seo": "Template SEO pages at scale. Not her model.",
+    "revops": "Sales-team lead routing. She has no sales team.",
+    "signup": "Software signup and trial flows. She has no app.",
+    "sms": "SMS is not one of her channels today. Wake it up if she adds it.",
+    "social": "Clashes with /ig-viral and the /ig skills, which own all social content and her voice.",
+    "video": "Clashes with the Video Studio, Creator OS editing and Edit Pack v2."
+  },
+  "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "become-marketing",
+  "version": "1.0.0",
+  "description": "Marketing department skills for Become HQ: 38 marketing skills assigned to named agents, 15 on the bench, and the /marketingskills map that keeps Jani's playbook, voice and approval rules in charge. Adapted from Corey Haines' Marketing Skills (MIT).",
+  "author": {
+    "name": "Become HQ"
+  },
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "become-hq"
+  ]
+}
