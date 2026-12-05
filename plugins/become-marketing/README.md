@@ -15,7 +15,15 @@ Changes from the original: skills renamed with the `mkt-` prefix; descriptions s
 ## Install
 
 - **Claude apps (chat and Cowork):** open `become-marketing.plugin` and accept it.
-- **Claude Code:** `claude --plugin-dir plugins/become-marketing`, or add this folder to a marketplace.
+- **Claude Code:** if you're signed in with the same claude.ai account, the plugin is usually already there (`claude plugin list` shows `become-marketing@synced`), and nothing more is needed. If it isn't, this folder is its own marketplace (`become-hq`). From the repo root:
+
+  ```
+  claude plugin marketplace add ./plugins/become-marketing
+  claude plugin install become-marketing@become-hq
+  ```
+
+  Install it one way only. A local install replaces the synced copy, so updates you upload to claude.ai won't reach that machine.
+- **One session only, no install:** `claude --plugin-dir plugins/become-marketing`.
 
 ## Change the line-up
 

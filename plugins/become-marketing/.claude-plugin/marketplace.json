@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "become-hq",
+  "description": "Jani's Become HQ plugins",
+  "owner": { "name": "Become HQ" },
+  "plugins": [
+    {
+      "name": "become-marketing",
+      "description": "Jani's marketing department: 38 marketing skills (mkt-*) mapped to Become HQ agents, plus the marketingskills router. Adapted from coreyhaines31/marketingskills (MIT).",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
