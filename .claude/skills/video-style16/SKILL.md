@@ -5,7 +5,7 @@ description: "Edit a video in the 3D Animated Short style: Pixar-style 3D charac
 
 # /video-style16: 3D Animated Short
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Pixar-style 3D characters acting out the story while you narrate.
 
@@ -24,6 +24,7 @@ Pixar-style 3D characters acting out the story while you narrate.
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** One of the most viral faceless formats right now. Costs the most AI credits per video.
+
 
 ## How to apply it
 

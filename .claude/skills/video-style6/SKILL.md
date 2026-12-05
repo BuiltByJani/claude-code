@@ -5,7 +5,7 @@ description: "Edit a video in the Gravity Blocks style: Every key idea is a bloc
 
 # /video-style6: Gravity Blocks
 
-**Type:** Full style (captions, cuts, sound for the whole video)
+**Group:** Text and depth
 
 Every key idea is a block with the word on it that falls and lands on the beat.
 
@@ -24,6 +24,7 @@ Every key idea is a block with the word on it that falls and lands on the beat.
 **Needs:** Talking-head footage plus a clear list or framework in the script.
 
 **Watch out:** Very satisfying to watch and great for lists. Takes longer to produce than caption styles.
+
 
 ## How to apply it
 

@@ -5,7 +5,7 @@ description: "Edit a video in the Cyberpunk City style: Neon city at night with 
 
 # /video-style17: Cyberpunk City
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Neon city at night with chromatic glitches.
 
@@ -24,6 +24,7 @@ Neon city at night with chromatic glitches.
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** Strong visual identity for tech and AI topics. A cliché if you aren't in that space.
+
 
 ## How to apply it
 

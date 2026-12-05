@@ -5,7 +5,7 @@ description: "Edit a video in the Paper Collage Stop-Motion style: Cut-out photo
 
 # /video-style13: Paper Collage Stop-Motion
 
-**Type:** Editing technique (layer on top of a full style)
+**Group:** Full caption and edit looks
 
 Cut-out photos and torn paper pieces jitter in stop-motion.
 
@@ -24,6 +24,7 @@ Cut-out photos and torn paper pieces jitter in stop-motion.
 **Needs:** Photos or AI images to cut out.
 
 **Watch out:** Very distinctive and handmade-looking. Labor-heavy unless AI generates the cut-outs.
+
 
 ## How to apply it
 

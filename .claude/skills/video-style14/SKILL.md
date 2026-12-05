@@ -5,7 +5,7 @@ description: "Edit a video in the Hand-Painted Anime style: Your scenes turned i
 
 # /video-style14: Hand-Painted Anime
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Your scenes turned into cel-shaded anime with painted skies and speed lines.
 
@@ -24,6 +24,7 @@ Your scenes turned into cel-shaded anime with painted skies and speed lines.
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** Huge share potential and very eye-catching. Character consistency across shots is the hard part.
+
 
 ## How to apply it
 

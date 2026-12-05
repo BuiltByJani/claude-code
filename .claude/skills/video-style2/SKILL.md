@@ -5,7 +5,7 @@ description: "Edit a video in the Impact Peaks style: Calm, organized frame with
 
 # /video-style2: Impact Peaks
 
-**Type:** Full style (captions, cuts, sound for the whole video)
+**Group:** Full caption and edit looks
 
 Calm, organized frame with 2–3 coordinated peaks: giant type, flash, zoom and hit at once.
 
@@ -24,6 +24,7 @@ Calm, organized frame with 2–3 coordinated peaks: giant type, flash, zoom and 
 **Needs:** Your talking-head footage.
 
 **Watch out:** My pick for a signature look. It keeps Bold Punch's retention but looks more deliberate and less like everyone else.
+
 
 ## How to apply it
 

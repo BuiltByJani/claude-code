@@ -5,7 +5,7 @@ description: "Edit a video in the Watercolor Dream style: Soft watercolor painti
 
 # /video-style18: Watercolor Dream
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Soft watercolor paintings that bleed into each other.
 
@@ -24,6 +24,7 @@ Soft watercolor paintings that bleed into each other.
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** Beautiful and calming. Low energy; weak hook unless the first line is strong.
+
 
 ## How to apply it
 

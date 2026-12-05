@@ -5,7 +5,7 @@ description: "Edit a video in the Bold Punch style: Huge 2-word captions with a 
 
 # /video-style1: Bold Punch
 
-**Type:** Full style (captions, cuts, sound for the whole video)
+**Group:** Full caption and edit looks
 
 Huge 2-word captions with a yellow keyword and a punch-in zoom on every key word.
 
@@ -24,6 +24,7 @@ Huge 2-word captions with a yellow keyword and a punch-in zoom on every key word
 **Needs:** Your talking-head footage.
 
 **Watch out:** The most proven retention format for talking heads. The catch: half of Instagram uses it, so it reads as generic unless your hook carries the video.
+
 
 ## How to apply it
 

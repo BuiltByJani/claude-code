@@ -5,7 +5,7 @@ description: "Edit a video in the Glitch / RGB Split style: Digital glitches, co
 
 # /video-style8: Glitch / RGB Split
 
-**Type:** Editing technique (layer on top of a full style)
+**Group:** Camera moves and transitions
 
 Digital glitches, color splits and jitter on the beat.
 
@@ -24,6 +24,7 @@ Digital glitches, color splits and jitter on the beat.
 **Needs:** Any footage.
 
 **Watch out:** Adds energy to any footage. Overused, it looks cheap.
+
 
 ## How to apply it
 

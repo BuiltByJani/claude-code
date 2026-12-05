@@ -5,7 +5,7 @@ description: "Edit a video in the Synthwave Sunset style: 80s sunset, neon grid 
 
 # /video-style20: Synthwave Sunset
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 80s sunset, neon grid floor, retro chrome.
 
@@ -24,6 +24,7 @@ description: "Edit a video in the Synthwave Sunset style: 80s sunset, neon grid 
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** Instant mood. Very dated if it doesn't fit your brand.
+
 
 ## How to apply it
 

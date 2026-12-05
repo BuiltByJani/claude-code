@@ -5,7 +5,7 @@ description: "Edit a video in the Comic Book Panels style: Halftone dots, bold o
 
 # /video-style19: Comic Book Panels
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Halftone dots, bold outlines, speech-bubble captions.
 
@@ -24,6 +24,7 @@ Halftone dots, bold outlines, speech-bubble captions.
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** Very fun and shareable. Busy frames can hurt readability on small screens.
+
 
 ## How to apply it
 

@@ -5,7 +5,7 @@ description: "Edit a video in the Claymation style: Everything looks hand-sculpt
 
 # /video-style15: Claymation
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Everything looks hand-sculpted from clay, with a slightly choppy stop-motion feel.
 
@@ -24,6 +24,7 @@ Everything looks hand-sculpted from clay, with a slightly choppy stop-motion fee
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** Charming and stands out. Can read as childish for premium brands.
+
 
 ## How to apply it
 

@@ -5,7 +5,7 @@ description: "Edit a video in the Text Behind Subject style: Giant words sit beh
 
 # /video-style11: Text Behind Subject
 
-**Type:** Editing technique (layer on top of a full style)
+**Group:** Text and depth
 
 Giant words sit behind you, so you stand in front of the text.
 
@@ -21,9 +21,13 @@ Giant words sit behind you, so you stand in front of the text.
 | Sound | Hit on each new title. |
 | Best for | Hooks, titles, thumbnails-in-motion. |
 
-**Needs:** Footage with good separation between you and the background.
+**Needs:** Footage with good separation between you and the background. Record on a plain white wall.
 
 **Watch out:** Looks high-end and is very on-trend. Needs subject cut-out (background removal), which adds a step.
+
+## Filming rule: white wall
+
+This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 

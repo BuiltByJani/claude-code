@@ -5,7 +5,7 @@ description: "Edit a video in the Animated Map Route style: A route draws itself
 
 # /video-style12: Animated Map Route
 
-**Type:** Editing technique (layer on top of a full style)
+**Group:** Things behind me
 
 A route draws itself across a map, Vox-documentary style.
 
@@ -24,6 +24,7 @@ A route draws itself across a map, Vox-documentary style.
 **Needs:** A script that mentions places.
 
 **Watch out:** Adds authority and context. Only useful when your story moves between places.
+
 
 ## How to apply it
 

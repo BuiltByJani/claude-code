@@ -5,7 +5,7 @@ description: "Edit a video in the Speed Ramp style: Footage slows to a crawl, th
 
 # /video-style7: Speed Ramp
 
-**Type:** Editing technique (layer on top of a full style)
+**Group:** Camera moves and transitions
 
 Footage slows to a crawl, then snaps to fast motion on the beat.
 
@@ -24,6 +24,7 @@ Footage slows to a crawl, then snaps to fast motion on the beat.
 **Needs:** Action footage shot at 60 fps or 120 fps.
 
 **Watch out:** Instant energy. Needs action footage shot at 60 fps or more; it does nothing for a still talking head.
+
 
 ## How to apply it
 

@@ -5,7 +5,7 @@ description: "Edit a video in the Variety Show Pop style: Interview clips dresse
 
 # /video-style3: Variety Show Pop
 
-**Type:** Full style (captions, cuts, sound for the whole video)
+**Group:** Full caption and edit looks
 
 Interview clips dressed like a TV variety show: key-phrase cards, emoji stickers, chapter titles.
 
@@ -24,6 +24,7 @@ Interview clips dressed like a TV variety show: key-phrase cards, emoji stickers
 **Needs:** Interview or podcast footage.
 
 **Watch out:** Makes plain interview footage fun to watch. Can tip into cheesy for serious topics.
+
 
 ## How to apply it
 

@@ -5,7 +5,7 @@ description: "Edit a video in the Neon Glow style: Glowing pink and cyan caption
 
 # /video-style5: Neon Glow
 
-**Type:** Full style (captions, cuts, sound for the whole video)
+**Group:** Full caption and edit looks
 
 Glowing pink and cyan captions over a darker grade. Night-time energy.
 
@@ -24,6 +24,7 @@ Glowing pink and cyan captions over a darker grade. Night-time energy.
 **Needs:** Footage; looks best shot in darker light.
 
 **Watch out:** Pops on a dark feed. Gets tiring fast if every video uses it.
+
 
 ## How to apply it
 

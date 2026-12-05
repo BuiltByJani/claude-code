@@ -5,7 +5,7 @@ description: "Edit a video in the Keynote Kinetic style: Clean white frame, one 
 
 # /video-style4: Keynote Kinetic
 
-**Type:** Full style (captions, cuts, sound for the whole video)
+**Group:** Text and depth
 
 Clean white frame, one big word at a time, gradient keyword. Product-launch feel.
 
@@ -24,6 +24,7 @@ Clean white frame, one big word at a time, gradient keyword. Product-launch feel
 **Needs:** A script; footage optional.
 
 **Watch out:** Looks premium and very clean. Hides your face for long stretches, so pair it with talking-head sections.
+
 
 ## How to apply it
 

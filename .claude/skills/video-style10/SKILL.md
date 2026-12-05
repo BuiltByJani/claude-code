@@ -5,7 +5,7 @@ description: "Edit a video in the Infinite Zoom-Through style: The camera keeps 
 
 # /video-style10: Infinite Zoom-Through
 
-**Type:** Editing technique (layer on top of a full style)
+**Group:** Hooks and openers
 
 The camera keeps zooming into the next scene without stopping.
 
@@ -24,6 +24,7 @@ The camera keeps zooming into the next scene without stopping.
 **Needs:** Several clips or AI images.
 
 **Watch out:** Hypnotic hook. Can cause motion sickness if it runs more than a few seconds.
+
 
 ## How to apply it
 

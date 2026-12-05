@@ -5,7 +5,7 @@ description: "Edit a video in the Anamorphic Epic style: Blockbuster teal-and-or
 
 # /video-style21: Anamorphic Epic
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Blockbuster teal-and-orange color grade with letterbox bars.
 
@@ -24,6 +24,7 @@ Blockbuster teal-and-orange color grade with letterbox bars.
 **Needs:** Your footage graded, or AI scenes for faceless versions.
 
 **Watch out:** Makes anything look like a movie. Common look; it's the grade, not the idea, so the story has to carry it.
+
 
 ## How to apply it
 

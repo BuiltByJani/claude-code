@@ -5,7 +5,7 @@ description: "Edit a video in the Chalkboard Sketch style: Everything drawn in w
 
 # /video-style23: Chalkboard Sketch
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Everything drawn in white chalk on a green board.
 
@@ -24,6 +24,7 @@ Everything drawn in white chalk on a green board.
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
 **Watch out:** Friendly and clear for teaching. Feels like school, which can lower perceived value for premium offers.
+
 
 ## How to apply it
 

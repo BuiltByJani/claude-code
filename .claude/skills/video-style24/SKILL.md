@@ -5,7 +5,7 @@ description: "Edit a video in the AI Fantasy \u2192 Reveal style: You appear som
 
 # /video-style24: AI Fantasy → Reveal
 
-**Type:** AI-generated look
+**Group:** Hooks and openers
 
 You appear somewhere amazing (AI-generated from your own footage), then hard cut to the real you.
 
@@ -24,6 +24,7 @@ You appear somewhere amazing (AI-generated from your own footage), then hard cut
 **Needs:** Your footage plus AI image or video generation from it (Higgsfield is connected).
 
 **Watch out:** Very strong hook and highly shareable. You must show the reveal so it isn't misleading.
+
 
 ## How to apply it
 

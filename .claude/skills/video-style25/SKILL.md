@@ -5,7 +5,7 @@ description: "Edit a video in the Teleport Clone style: Every sentence you're in
 
 # /video-style25: Teleport Clone
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 Every sentence you're in a new place: desert, city, beach. AI places you there, synced to your voice.
 
@@ -24,6 +24,7 @@ Every sentence you're in a new place: desert, city, beach. AI places you there, 
 **Needs:** Clear footage of you plus AI video with lip-sync (Higgsfield is connected).
 
 **Watch out:** Jaw-dropping when done well. The most technically demanding style here: needs AI video with lip-sync.
+
 
 ## How to apply it
 

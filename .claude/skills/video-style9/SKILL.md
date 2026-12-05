@@ -5,7 +5,7 @@ description: "Edit a video in the Mask Transition style: Something passes in fro
 
 # /video-style9: Mask Transition
 
-**Type:** Editing technique (layer on top of a full style)
+**Group:** Camera moves and transitions
 
 Something passes in front of the lens (a pole, a person, your hand) and reveals a new scene.
 
@@ -24,6 +24,7 @@ Something passes in front of the lens (a pole, a person, your hand) and reveals 
 **Needs:** Two clips filmed passing the same kind of object.
 
 **Watch out:** Looks expensive and gets saves. Needs planned filming: you walk past an object in both clips.
+
 
 ## How to apply it
 

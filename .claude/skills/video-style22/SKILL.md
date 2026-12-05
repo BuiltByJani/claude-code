@@ -5,7 +5,7 @@ description: "Edit a video in the Hologram style: You appear as a flickering hol
 
 # /video-style22: Hologram
 
-**Type:** AI-generated look
+**Group:** AI-generated looks
 
 You appear as a flickering holographic projection.
 
@@ -21,9 +21,13 @@ You appear as a flickering holographic projection.
 | Sound | Sci-fi hum, data blips. |
 | Best for | AI and tech topics, futuristic announcements. |
 
-**Needs:** Footage with background removal, or AI scenes.
+**Needs:** Footage with background removal, or AI scenes. Record on a plain white wall.
 
 **Watch out:** Cool, futuristic hook. A novelty for one-off posts.
+
+## Filming rule: white wall
+
+This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
