@@ -47,13 +47,16 @@ this repo, whatever the topic.
 1. **Work at the highest effort.** `.claude/settings.json` sets
    `effortLevel` to `xhigh`, and each agent in `.claude/agents` sets
    `effort: xhigh`. Do not lower either.
-2. **Bring in every agent that fits the topic.** Before starting, work out
+2. **Bring in every agent that fits the topic.** Start every request by
+   running the `chief-of-staff` skill, which routes the work to the right
+   agents. If that skill is not available, do the routing yourself: work out
    which department or niche the request belongs to. Use each matching agent
    in `.claude/agents` and each matching skill in `.claude/skills`. Then open
    the owner's team dashboard (the pinned artifact that lists the AI team by
    department), read the agents in the matching departments that are not
    marked hidden, and apply their job cards and standing instructions.
-3. **Have them work together.** One request gets one combined answer, checked
+3. **Have them work together, always.** No agent works alone when another
+   agent's department touches the task. One request gets one combined answer, checked
    against the owner's standing rules before it is shown. Say which agents
    worked on it.
 4. **Say at once what is missing.** If an agent needs a file, a connection, a
