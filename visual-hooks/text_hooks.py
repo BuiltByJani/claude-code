@@ -312,8 +312,11 @@ def hook_reveal(a):
             return (after if state["seen"] else before), m
         state["seen"] = True
         x = float(np.median(cols))                          # your body's centre line
-        state["edge"] = x if state["edge"] is None else 0.6 * state["edge"] + 0.4 * x
-        return state["edge"], m
+        x = x if state["edge"] is None else 0.6 * state["edge"] + 0.4 * x
+        if state["edge"] is not None:                       # never un-reveal: light changes or
+            x = max(x, state["edge"]) if rightward else min(x, state["edge"])  # shadows after you exit
+        state["edge"] = x
+        return x, m
 
     def overlay(t, frame):
         if t < a.at:
