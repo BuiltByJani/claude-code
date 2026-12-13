@@ -1,0 +1,24 @@
+{
+  "name": "builtbyjani-title-pack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jani's reusable animated text styles: Word Slam, Flying Words, Lightbulb Pop. Built once, identical every time.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:slam": "remotion render src/index.ts WordSlam out/word-slam.mov --codec=prores --prores-profile=4444 --props=props/word-slam.json",
+    "render:fly": "remotion render src/index.ts FlyingWords out/flying-words.mov --codec=prores --prores-profile=4444 --props=props/flying-words.json",
+    "render:bulb": "remotion render src/index.ts LightbulbPop out/lightbulb-pop.mov --codec=prores --prores-profile=4444 --props=props/lightbulb-pop.json"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/playfair-display": "^5.3.0",
+    "@remotion/cli": "4.0.370",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.370"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
