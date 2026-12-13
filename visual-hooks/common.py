@@ -147,10 +147,13 @@ def write_video(frames, out_path, audio=None, fps=OUT_FPS):
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24",
            "-s", f"{OUT_W}x{OUT_H}", "-r", str(fps), "-i", "-"]
     filt = []
-    for i, (path, src_start, out_start, dur) in enumerate(tracks):
+    for i, tr in enumerate(tracks):
+        path, src_start, out_start, dur = tr[:4]
+        tempo = tr[4] if len(tr) > 4 else 1.0      # optional 5th item: play this piece faster/slower
         cmd += ["-ss", f"{src_start:.3f}"] + (["-t", f"{dur:.3f}"] if dur else []) + ["-i", path]
         d = int(round(out_start * 1000))
-        filt.append(f"[{i + 1}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}:all=1,apad[a{i}]")
+        tf = "" if abs(tempo - 1) < 1e-3 else f"atempo={min(100.0, max(0.5, tempo)):.4f},"
+        filt.append(f"[{i + 1}:a]{tf}aresample=48000,aformat=channel_layouts=stereo,adelay={d}:all=1,apad[a{i}]")
     if tracks:
         if len(tracks) == 1:
             filt[-1] = filt[-1].replace("[a0]", "[aout]")
