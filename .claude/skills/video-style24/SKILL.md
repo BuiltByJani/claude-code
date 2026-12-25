@@ -1,29 +1,31 @@
 ---
 name: video-style24
-description: "Edit a video in the AI Fantasy \u2192 Reveal style: You appear somewhere amazing (AI-generated from your own footage), then hard cut to the real you. Use when the user says /video-style24, \"style 24\", \"AI Fantasy \u2192 Reveal style\", or asks to edit a video with this look."
+description: "Edit a video in the Cyberpunk City style: Neon city at night with chromatic glitches. Use when the user says /video-style24, \"style 24\", \"Cyberpunk City style\", or asks to edit a video with this look."
 ---
 
-# /video-style24: AI Fantasy → Reveal
+# /video-style24: Cyberpunk City
 
-**Group:** Hooks and openers
+**Group:** AI-generated looks
 
-You appear somewhere amazing (AI-generated from your own footage), then hard cut to the real you.
+Neon city at night with chromatic glitches.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Bold captions. |
-| Type | Anton |
-| Palette | `#ff9a8b` `#a18cd1` `#3a3a3a` |
-| Pacing | Fantasy for 3–5 s, then hard cut to reality, then split-screen and method. |
-| Transitions | Hard cut, split-screen before/after. |
-| Sound | Dreamy music, record scratch at the reveal. |
-| Best for | AI tutorials, "how I made this", attention hooks. |
+| Captions | Neon glow captions. |
+| Type | Montserrat Black |
+| Palette | `#12002b` `#ff2bd6` `#08f7fe` |
+| Pacing | Fast, beat-synced. |
+| Transitions | Glitch cuts. |
+| Sound | Synthwave, phonk. |
+| Best for | Tech, AI, futuristic topics, music. |
 
-**Needs:** Your footage plus AI image or video generation from it (Higgsfield is connected).
+**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
-**Watch out:** Very strong hook and highly shareable. You must show the reveal so it isn't misleading.
+**Watch out:** Strong visual identity for tech and AI topics. A cliché if you aren't in that space.
 
 
 ## How to apply it
@@ -48,4 +50,4 @@ You appear somewhere amazing (AI-generated from your own footage), then hard cut
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/pycodebr/heditor (revelacao-ia style)
+- https://github.com/su6osec/faceless-shorts (cyberpunk_glitch)

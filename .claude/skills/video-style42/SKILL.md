@@ -1,30 +1,35 @@
 ---
 name: video-style42
-description: "Edit a video in the Luxury Dark style: Black and gold, a tall wide-tracked serif, slow motion and a sweeping light. Use when the user says /video-style42, \"style 42\", \"Luxury Dark style\", or asks to edit a video with this look."
+description: "Edit a video in the Reel Orbit style: Your best reel covers orbit your head with their real view counts. Use when the user says /video-style42, \"style 42\", \"Reel Orbit style\", or asks to edit a video with this look."
 ---
 
-# /video-style42: Luxury Dark
+# /video-style42: Reel Orbit
 
-**Group:** Full caption and edit looks
+**Group:** Things behind me
 
-Black and gold, a tall wide-tracked serif, slow motion and a sweeping light.
+Your best reel covers orbit your head with their real view counts.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Small, widely spaced gold serif captions. |
-| Type | Cinzel |
-| Palette | `#050505` `#d4af37` `#f0e2b6` |
-| Pacing | Slow; long holds and slow motion. |
-| Transitions | Light sweeps, slow fades. |
-| Sound | Cinematic strings, deep piano. |
-| Best for | High-ticket offers, fashion, real estate, luxury. |
+| Captions | Reel tiles with view counts; clean captions. |
+| Type | Inter Bold |
+| Palette | `#7c4dff` `#ff6fb5` `#22e4ff` |
+| Pacing | Orbit during the credibility line. |
+| Transitions | Tiles fly in to orbit, then out. |
+| Sound | Light shimmer. |
+| Best for | Social proof, "how I got X views", intros. |
 
-**Needs:** Footage shot in darker light or against black.
+**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Your real reel covers and view counts. Record on a plain white wall.
 
-**Watch out:** Signals premium instantly. Slow pacing loses some scrollers, so the first line has to hit.
+**Watch out:** Instant credibility. Only works with real numbers; never fake them.
 
+## Filming rule: white wall
+
+This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
@@ -53,4 +58,4 @@ Black and gold, a tall wide-tracked serif, slow motion and a sweeping light.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/bangtutorial/bang-motion (Luxury dark direction)
+- https://github.com/yassinebssl/claude-code-edits (ReelOrbit)

@@ -1,33 +1,32 @@
 ---
 name: video-style46
-description: "Edit a video in the Text Along Your Outline style: Your words flow along the outline of your head and shoulders. Use when the user says /video-style46, \"style 46\", \"Text Along Your Outline style\", or asks to edit a video with this look."
+description: "Edit a video in the 3D Word on Desk style: A solid 3D word stands on the desk in front of you and slowly turns. Use when the user says /video-style46, \"style 46\", \"3D Word on Desk style\", or asks to edit a video with this look."
 ---
 
-# /video-style46: Text Along Your Outline
+# /video-style46: 3D Word on Desk
 
 **Group:** Text and depth
 
-Your words flow along the outline of your head and shoulders.
+A solid 3D word stands on the desk in front of you and slowly turns.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Text runs along your silhouette. |
-| Type | Inter ExtraBold |
-| Palette | `#ff8a3d` `#2c2f38` |
-| Pacing | Flows during the hook. |
-| Transitions | Text streams in along the path. |
-| Sound | Soft whoosh. |
-| Best for | Hooks, slogans, artistic intros. |
+| Captions | One extruded word in front of you. |
+| Type | Anton, extruded |
+| Palette | `#f4efe6` `#867862` `#2c2f38` |
+| Pacing | Word holds through a key line. |
+| Transitions | Word drops onto the desk. |
+| Sound | Heavy thud on landing. |
+| Best for | Brand names, one-word themes, product names. |
 
-**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
+**Needs:** Footage with a desk or surface in frame.
 
-**Watch out:** Very original. Needs a clean cutout outline.
+**Watch out:** Tangible and premium. Needs a desk or surface in your shot.
 
-## Filming rule: white wall
-
-This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
@@ -56,4 +55,5 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/yassinebssl/claude-code-edits (TextPath)
+- https://github.com/yassinebssl/claude-code-edits (Text3D)
+- https://github.com/Rythamo8055/kinetic-typography-kit (3D extrude)

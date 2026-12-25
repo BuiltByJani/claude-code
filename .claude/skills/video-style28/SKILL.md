@@ -1,44 +1,41 @@
 ---
 name: video-style28
-description: "Edit a video in the Knockout Text Portal style: Your video plays inside giant letters on black, then the camera flies through the letters into the full shot. Use when the user says /video-style28, \"style 28\", \"Knockout Text Portal style\", or asks to edit a video with this look."
+description: "Edit a video in the Chalkboard Sketch style: Everything drawn in white chalk on a green board. Use when the user says /video-style28, \"style 28\", \"Chalkboard Sketch style\", or asks to edit a video with this look."
 ---
 
-# /video-style28: Knockout Text Portal
+# /video-style28: Chalkboard Sketch
 
-**Group:** Hooks and openers
+**Group:** AI-generated looks
 
-Your video plays inside giant letters on black, then the camera flies through the letters into the full shot.
+Everything drawn in white chalk on a green board.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | One giant word as a window into the footage. |
-| Type | Anton |
-| Palette | `#000000` `#ffffff` |
-| Pacing | 1.5–2 s opener, then normal edit. |
-| Transitions | Zoom-through the letters. |
-| Sound | Rising whoosh into a hit. |
-| Best for | Openers, hooks, chapter starts. |
+| Captions | Handwritten captions. |
+| Type | Caveat |
+| Palette | `#23352b` `#eeeeee` `#ffe28a` |
+| Pacing | Drawings appear as you explain. |
+| Transitions | Erase-and-redraw. |
+| Sound | Chalk scratches. |
+| Best for | Teaching, frameworks, simple explainers. |
 
-**Needs:** Any footage.
+**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
-**Watch out:** One of the strongest scroll-stopping openers. Use it once per video, at the start.
+**Watch out:** Friendly and clear for teaching. Feels like school, which can lower perceived value for premium offers.
 
 
 ## How to apply it
 
-1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
-2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
-3. Build captions to the spec above (font, size, colors, animation, position).
-4. Add the motion moves from Pacing and Transitions at the moments the spec names.
-5. Add sound from the Sound line, then mix to the audio rule.
-6. Render and run the QA checklist.
-
-**Ways to produce it, best to simplest:**
-- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
-- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
-- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
+1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
+2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
+3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
+4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
+5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
+6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
 
 ## Rules for every edit (all styles)
 
@@ -53,5 +50,4 @@ Your video plays inside giant letters on black, then the camera flies through th
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/Rythamo8055/kinetic-typography-kit (knockout + zoom-through)
-- https://github.com/yassinebssl/claude-code-edits (ZoomThrough)
+- https://github.com/su6osec/faceless-shorts (chalkboard style)

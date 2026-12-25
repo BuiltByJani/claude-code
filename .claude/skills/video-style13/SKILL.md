@@ -1,36 +1,38 @@
 ---
 name: video-style13
-description: "Edit a video in the Paper Collage Stop-Motion style: Cut-out photos and torn paper pieces jitter in stop-motion. Use when the user says /video-style13, \"style 13\", \"Paper Collage Stop-Motion style\", or asks to edit a video with this look."
+description: "Edit a video in the Glitch / RGB Split style: Digital glitches, color splits and jitter on the beat. Use when the user says /video-style13, \"style 13\", \"Glitch / RGB Split style\", or asks to edit a video with this look."
 ---
 
-# /video-style13: Paper Collage Stop-Motion
+# /video-style13: Glitch / RGB Split
 
-**Group:** Full caption and edit looks
+**Group:** Camera moves and transitions
 
-Cut-out photos and torn paper pieces jitter in stop-motion.
+Digital glitches, color splits and jitter on the beat.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Handwritten-style captions. |
-| Type | Caveat |
-| Palette | `#e9dfcf` `#2a2a2a` `#ffe28a` |
-| Pacing | Choppy 12 fps stop-motion feel. |
-| Transitions | Paper tears, pieces sliding in. |
-| Sound | Paper rustle, tape sounds. |
-| Best for | Storytelling, explainers, personal-brand origin stories. |
+| Captions | Captions with a pink and cyan split. |
+| Type | Anton |
+| Palette | `#ff00ff` `#00ffff` `#1a1c22` |
+| Pacing | Glitch hits on beats and topic changes. |
+| Transitions | Glitch cuts, datamosh. |
+| Sound | Digital stutters, bass hits. |
+| Best for | Tech, gaming, music, edgy hooks. |
 
-**Needs:** Photos or AI images to cut out.
+**Needs:** Any footage.
 
-**Watch out:** Very distinctive and handmade-looking. Labor-heavy unless AI generates the cut-outs.
+**Watch out:** Adds energy to any footage. Overused, it looks cheap.
 
 
 ## How to apply it
 
 This is a **technique**, not a full look. It goes on top of a full style.
-- If the user names a base style ("/video-style2 with /video-style7"), use that.
-- If they don't, use **/video-style2 (Impact Peaks)** as the base and say so in one line.
+- If the user names a base style ("/video-style58 with /video-style61"), use that.
+- If they don't, use **/video-style58 (Impact Peaks)** as the base and say so in one line.
 
 1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
 2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
@@ -51,4 +53,4 @@ This is a **technique**, not a full look. It goes on top of a full style.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/malikisaputra-source/template-kolase-vox (Vox paper collage)
+- https://github.com/su6osec/faceless-shorts (glitch wind transition)

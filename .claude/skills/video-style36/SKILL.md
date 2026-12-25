@@ -1,44 +1,34 @@
 ---
 name: video-style36
-description: "Edit a video in the 3D Word on Desk style: A solid 3D word stands on the desk in front of you and slowly turns. Use when the user says /video-style36, \"style 36\", \"3D Word on Desk style\", or asks to edit a video with this look."
+description: "Edit a video in the Future-Self Selfie style: A selfie moment with your future self, side by side. No real celebrities. Use when the user says /video-style36, \"style 36\", \"Future-Self Selfie style\", or asks to edit a video with this look."
 ---
 
-# /video-style36: 3D Word on Desk
+# /video-style36: Future-Self Selfie
 
-**Group:** Text and depth
+**Group:** AI-generated looks
 
-A solid 3D word stands on the desk in front of you and slowly turns.
+A selfie moment with your future self, side by side. No real celebrities.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | One extruded word in front of you. |
-| Type | Anton, extruded |
-| Palette | `#f4efe6` `#867862` `#2c2f38` |
-| Pacing | Word holds through a key line. |
-| Transitions | Word drops onto the desk. |
-| Sound | Heavy thud on landing. |
-| Best for | Brand names, one-word themes, product names. |
+| Look | A selfie moment with your future self, side by side. No real celebrities. |
+| Best for | Becoming, 2027 vision |
 
-**Needs:** Footage with a desk or surface in frame.
-
-**Watch out:** Tangible and premium. Needs a desk or surface in your shot.
+**Needs:** AI image or video generation (uses credits) plus your script or voiceover.
 
 
 ## How to apply it
 
-1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
-2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
-3. Build captions to the spec above (font, size, colors, animation, position).
-4. Add the motion moves from Pacing and Transitions at the moments the spec names.
-5. Add sound from the Sound line, then mix to the audio rule.
-6. Render and run the QA checklist.
-
-**Ways to produce it, best to simplest:**
-- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
-- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
-- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
+1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
+2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
+3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
+4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
+5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
+6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
 
 ## Rules for every edit (all styles)
 
@@ -50,8 +40,6 @@ A solid 3D word stands on the desk in front of you and slowly turns.
 - **Check needs first.** Read the "Needs" line before touching footage. If anything is missing, tell the user right away in one message, listing everything missing at once. Don't start and stop later.
 - **QA before delivery:** watch the full render once at phone size. Check caption spelling against the audio, no caption sits in a safe zone, no frozen frames, no audio clipping, and the hook lands in the first 1.5 s.
 
-## Sources
+## Source
 
-Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/yassinebssl/claude-code-edits (Text3D)
-- https://github.com/Rythamo8055/kinetic-typography-kit (3D extrude)
+From the creator's own Mac style list (Social Media Dashboard command pack).

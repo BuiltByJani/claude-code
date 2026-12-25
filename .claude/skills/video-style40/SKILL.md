@@ -1,29 +1,31 @@
 ---
 name: video-style40
-description: "Edit a video in the Liquid Glass Creator style: Apple liquid-glass UI, a Dynamic-Island pill that morphs, and caption pills colored from your outfit. Use when the user says /video-style40, \"style 40\", \"Liquid Glass Creator style\", or asks to edit a video with this look."
+description: "Edit a video in the Knockout Text Portal style: Your video plays inside giant letters on black, then the camera flies through the letters into the full shot. Use when the user says /video-style40, \"style 40\", \"Knockout Text Portal style\", or asks to edit a video with this look."
 ---
 
-# /video-style40: Liquid Glass Creator
+# /video-style40: Knockout Text Portal
 
-**Group:** Layouts
+**Group:** Hooks and openers
 
-Apple liquid-glass UI, a Dynamic-Island pill that morphs, and caption pills colored from your outfit.
+Your video plays inside giant letters on black, then the camera flies through the letters into the full shot.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | White glass pills under the face; keywords in a color sampled from your outfit. |
-| Type | Inter Bold |
-| Palette | `#ffffffd9` `#2a9d8f` `#151c1c` |
-| Pacing | Caption per phrase; island morphs on key moments. |
-| Transitions | Glass morphs, half-screen B-roll. |
-| Sound | Original music and three-pass sound design. |
-| Best for | Everyday talking-head posts that need to look premium. |
+| Captions | One giant word as a window into the footage. |
+| Type | Anton |
+| Palette | `#000000` `#ffffff` |
+| Pacing | 1.5–2 s opener, then normal edit. |
+| Transitions | Zoom-through the letters. |
+| Sound | Rising whoosh into a hit. |
+| Best for | Openers, hooks, chapter starts. |
 
-**Needs:** Talking-head footage.
+**Needs:** Any footage.
 
-**Watch out:** A strong all-round house style that adapts to each outfit. Subtler than the giant-text styles.
+**Watch out:** One of the strongest scroll-stopping openers. Use it once per video, at the start.
 
 
 ## How to apply it
@@ -53,4 +55,5 @@ Apple liquid-glass UI, a Dynamic-Island pill that morphs, and caption pills colo
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/thisisfaizi/Video-Editing-Skill (short-form-video-editing)
+- https://github.com/Rythamo8055/kinetic-typography-kit (knockout + zoom-through)
+- https://github.com/yassinebssl/claude-code-edits (ZoomThrough)

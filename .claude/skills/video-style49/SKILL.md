@@ -1,39 +1,46 @@
 ---
 name: video-style49
-description: "Edit a video in the Blueprint style: Everything drawn as white technical lines on blueprint paper. Use when the user says /video-style49, \"style 49\", \"Blueprint style\", or asks to edit a video with this look."
+description: "Edit a video in the Variable-Font Pulse style: One word breathes from hairline thin to ultra bold, in time with your voice. Use when the user says /video-style49, \"style 49\", \"Variable-Font Pulse style\", or asks to edit a video with this look."
 ---
 
-# /video-style49: Blueprint
+# /video-style49: Variable-Font Pulse
 
-**Group:** AI-generated looks
+**Group:** Text and depth
 
-Everything drawn as white technical lines on blueprint paper.
+One word breathes from hairline thin to ultra bold, in time with your voice.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Monospace typed captions. |
-| Type | JetBrains Mono |
-| Palette | `#0b3d91` `#ffffff` |
-| Pacing | Lines draw on as you explain. |
-| Transitions | Line-draw wipes. |
-| Sound | Pencil and drafting sounds. |
-| Best for | How things work, business plans, systems, engineering. |
+| Captions | A single word pulsing weight. |
+| Type | Inter variable 100–900 |
+| Palette | `#ffffff` `#2c2f38` |
+| Pacing | Pulse on stressed syllables. |
+| Transitions | Weight morphs. |
+| Sound | Subtle swells. |
+| Best for | Mindset, wellness, emotional hooks. |
 
-**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
+**Needs:** Any footage.
 
-**Watch out:** Smart and credible look. Can feel dry without a strong voiceover.
+**Watch out:** Elegant and unusual. Too subtle to carry a whole video alone.
 
 
 ## How to apply it
 
-1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
-2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
-3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
-4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
-5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
-6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
+1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
+2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
+3. Build captions to the spec above (font, size, colors, animation, position).
+4. Add the motion moves from Pacing and Transitions at the moments the spec names.
+5. Add sound from the Sound line, then mix to the audio rule.
+6. Render and run the QA checklist.
+
+**Ways to produce it, best to simplest:**
+- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
+- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
+- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
 
 ## Rules for every edit (all styles)
 
@@ -48,4 +55,4 @@ Everything drawn as white technical lines on blueprint paper.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (blueprint style)
+- https://github.com/Rythamo8055/kinetic-typography-kit (variable-font pulse)

@@ -1,42 +1,46 @@
 ---
 name: video-style48
-description: "Edit a video in the Whip-Pan Transitions style: A fast blurred swipe hides the cut into a new scene. Use when the user says /video-style48, \"style 48\", \"Whip-Pan Transitions style\", or asks to edit a video with this look."
+description: "Edit a video in the Zoom Grid style: Pull back to a wall of your moments, glide across, then dive into another clip. Use when the user says /video-style48, \"style 48\", \"Zoom Grid style\", or asks to edit a video with this look."
 ---
 
-# /video-style48: Whip-Pan Transitions
+# /video-style48: Zoom Grid
 
 **Group:** Camera moves and transitions
 
-A fast blurred swipe hides the cut into a new scene.
+Pull back to a wall of your moments, glide across, then dive into another clip.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Bold captions. |
-| Type | Anton |
-| Palette | `#ffffff` `#ffe600` |
-| Pacing | A whip between every scene or outfit change. |
-| Transitions | Whip pans with motion blur. |
-| Sound | Whoosh on every whip. |
-| Best for | Outfit changes, travel, before/after, multiple locations. |
+| Captions | Clean captions. |
+| Type | Inter |
+| Palette | `#111111` `#7c4dff` `#ffd400` |
+| Pacing | Grid moment between sections. |
+| Transitions | Pull back, glide, dive in. |
+| Sound | Whooshes. |
+| Best for | Recaps, montages, "my year", multi-topic videos. |
 
-**Needs:** Clips filmed with a camera swipe at each end.
+**Needs:** Several clips of you.
 
-**Watch out:** Classic for a reason. Needs you to film a matching swipe at the end of one clip and the start of the next.
+**Watch out:** Great section transition. Needs several clips.
 
 
 ## How to apply it
 
-This is a **technique**, not a full look. It goes on top of a full style.
-- If the user names a base style ("/video-style2 with /video-style7"), use that.
-- If they don't, use **/video-style2 (Impact Peaks)** as the base and say so in one line.
+1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
+2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
+3. Build captions to the spec above (font, size, colors, animation, position).
+4. Add the motion moves from Pacing and Transitions at the moments the spec names.
+5. Add sound from the Sound line, then mix to the audio rule.
+6. Render and run the QA checklist.
 
-1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
-2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
-3. Build the move to the spec above, sync it to the music beat or a spoken keyword, add its sound effect, then run the QA checklist.
-
-**Tools:** Remotion or HyperFrames render here, Eddie AI, or manual steps for CapCut / Premiere with exact timings.
+**Ways to produce it, best to simplest:**
+- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
+- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
+- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
 
 ## Rules for every edit (all styles)
 
@@ -51,4 +55,4 @@ This is a **technique**, not a full look. It goes on top of a full style.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (slide transitions)
+- https://github.com/yassinebssl/claude-code-edits (ZoomGrid)

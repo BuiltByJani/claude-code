@@ -1,30 +1,35 @@
 ---
 name: video-style38
-description: "Edit a video in the Editing-Suite Pull-Back style: Pull back until your shot is on the monitor of an editing suite with a live timeline running. Use when the user says /video-style38, \"style 38\", \"Editing-Suite Pull-Back style\", or asks to edit a video with this look."
+description: "Edit a video in the Elite Signature style: You cut out on a clean grey studio, a small headline on top, one giant gradient word behind you. Use when the user says /video-style38, \"style 38\", \"Elite Signature style\", or asks to edit a video with this look."
 ---
 
-# /video-style38: Editing-Suite Pull-Back
+# /video-style38: Elite Signature
 
-**Group:** Camera moves and transitions
+**Group:** Text and depth
 
-Pull back until your shot is on the monitor of an editing suite with a live timeline running.
+You cut out on a clean grey studio, a small headline on top, one giant gradient word behind you.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Clean captions. |
-| Type | Inter + mono |
-| Palette | `#1a1b20` `#ff3b30` `#7c4dff` |
-| Pacing | Pull back as you talk about the process. |
-| Transitions | Pull-back reveal. |
-| Sound | Keyboard taps, UI clicks. |
-| Best for | Behind the scenes, "how I made this", editing content. |
+| Captions | Small tight headline (Inter ExtraBold) over one giant word in a dark-brown-to-rust gradient that sits behind your head and shoulders. No running captions on the hook frame. |
+| Type | Inter Black, tight −7% tracking |
+| Palette | `#d6d6d6` `#141414` `#2a0a02` `#7a230b` `#e2471c` |
+| Pacing | Hold the hero frame 1.5–2 s, then switch to clean captions. New giant word at each section. |
+| Transitions | Giant word rises from behind you; soft cut to the next word. |
+| Sound | Low sub-boom when the word lands, minimal bed. |
+| Best for | Personal brand, offers, authority posts, premium positioning. |
 
-**Needs:** Any footage.
+**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
 
-**Watch out:** Perfect meta content for a creator who edits with AI. Niche outside that topic.
+**Watch out:** The most premium-looking style on this board and it works as both the hook and the cover. Needs a clean background and a good cutout, or the edges look cheap.
 
+## Filming rule: white wall
+
+This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
@@ -53,4 +58,6 @@ Pull back until your shot is on the monitor of an editing suite with a live time
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/yassinebssl/claude-code-edits (PullBack)
+- https://github.com/Rythamo8055/kinetic-typography-kit (text behind subject)
+- https://github.com/thisisfaizi/Video-Editing-Skill (captions behind the person)
+- https://github.com/yassinebssl/claude-code-edits (TextBehind)

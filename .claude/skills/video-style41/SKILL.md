@@ -1,30 +1,35 @@
 ---
 name: video-style41
-description: "Edit a video in the Variable-Font Pulse style: One word breathes from hairline thin to ultra bold, in time with your voice. Use when the user says /video-style41, \"style 41\", \"Variable-Font Pulse style\", or asks to edit a video with this look."
+description: "Edit a video in the Glass Widgets style: Smoked-glass phone widgets float in the room behind you: a clock, a song, a notification that drops in. Use when the user says /video-style41, \"style 41\", \"Glass Widgets style\", or asks to edit a video with this look."
 ---
 
-# /video-style41: Variable-Font Pulse
+# /video-style41: Glass Widgets
 
-**Group:** Text and depth
+**Group:** Things behind me
 
-One word breathes from hairline thin to ultra bold, in time with your voice.
+Smoked-glass phone widgets float in the room behind you: a clock, a song, a notification that drops in.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | A single word pulsing weight. |
-| Type | Inter variable 100–900 |
-| Palette | `#ffffff` `#2c2f38` |
-| Pacing | Pulse on stressed syllables. |
-| Transitions | Weight morphs. |
-| Sound | Subtle swells. |
-| Best for | Mindset, wellness, emotional hooks. |
+| Captions | Clean captions; the notification carries the key line. |
+| Type | Inter (iOS feel) |
+| Palette | `#ffffff40` `#2c2f38` `#ffffff` |
+| Pacing | A widget animates on each point. |
+| Transitions | Notification drop-ins, glass blur. |
+| Sound | iPhone-style tap and ding. |
+| Best for | Tech, productivity, "day in my life", app tips. |
 
-**Needs:** Any footage.
+**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
 
-**Watch out:** Elegant and unusual. Too subtle to carry a whole video alone.
+**Watch out:** Very current and polished. Must feature real info (your real song, your real numbers).
 
+## Filming rule: white wall
+
+This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
@@ -53,4 +58,5 @@ One word breathes from hairline thin to ultra bold, in time with your voice.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/Rythamo8055/kinetic-typography-kit (variable-font pulse)
+- https://github.com/yassinebssl/claude-code-edits (GlassWidgets)
+- https://github.com/thisisfaizi/Video-Editing-Skill (Apple liquid-glass UI)

@@ -1,42 +1,46 @@
 ---
 name: video-style10
-description: "Edit a video in the Infinite Zoom-Through style: The camera keeps zooming into the next scene without stopping. Use when the user says /video-style10, \"style 10\", \"Infinite Zoom-Through style\", or asks to edit a video with this look."
+description: "Edit a video in the Keynote Kinetic style: Clean white frame, one big word at a time, gradient keyword. Product-launch feel. Use when the user says /video-style10, \"style 10\", \"Keynote Kinetic style\", or asks to edit a video with this look."
 ---
 
-# /video-style10: Infinite Zoom-Through
+# /video-style10: Keynote Kinetic
 
-**Group:** Hooks and openers
+**Group:** Text and depth
 
-The camera keeps zooming into the next scene without stopping.
+Clean white frame, one big word at a time, gradient keyword. Product-launch feel.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Bold captions. |
-| Type | Anton |
-| Palette | `#ffffff` `#1a1c22` |
-| Pacing | Continuous forward motion. |
-| Transitions | Zoom-throughs between every shot. |
-| Sound | Rising whooshes. |
-| Best for | Hooks, travel montages, "going deeper" storytelling. |
+| Captions | One huge word, tight letter-spacing, blur-in. Keywords get a blue-to-purple gradient. |
+| Type | Inter Black (SF Pro feel) |
+| Palette | `#f5f5f7` `#1d1d1f` `#0071e3` `#a24bff` |
+| Pacing | One word or short phrase per beat, timed to the voice. |
+| Transitions | Blur dissolves, smooth scale. |
+| Sound | Minimal piano or synth bed; soft swoosh on keywords. |
+| Best for | Product launches, recaps, year-in-review, offers. |
 
-**Needs:** Several clips or AI images.
+**Needs:** A script; footage optional.
 
-**Watch out:** Hypnotic hook. Can cause motion sickness if it runs more than a few seconds.
+**Watch out:** Looks premium and very clean. Hides your face for long stretches, so pair it with talking-head sections.
 
 
 ## How to apply it
 
-This is a **technique**, not a full look. It goes on top of a full style.
-- If the user names a base style ("/video-style2 with /video-style7"), use that.
-- If they don't, use **/video-style2 (Impact Peaks)** as the base and say so in one line.
+1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
+2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
+3. Build captions to the spec above (font, size, colors, animation, position).
+4. Add the motion moves from Pacing and Transitions at the moments the spec names.
+5. Add sound from the Sound line, then mix to the audio rule.
+6. Render and run the QA checklist.
 
-1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
-2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
-3. Build the move to the spec above, sync it to the music beat or a spoken keyword, add its sound effect, then run the QA checklist.
-
-**Tools:** Remotion or HyperFrames render here, Eddie AI, or manual steps for CapCut / Premiere with exact timings.
+**Ways to produce it, best to simplest:**
+- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
+- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
+- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
 
 ## Rules for every edit (all styles)
 
@@ -51,4 +55,4 @@ This is a **technique**, not a full look. It goes on top of a full style.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (impact zoom-in transition)
+- https://github.com/IskakovDamir/apple-motion (Apple recap measurements)

@@ -1,47 +1,41 @@
 ---
 name: video-style29
-description: "Edit a video in the Glass Widgets style: Smoked-glass phone widgets float in the room behind you: a clock, a song, a notification that drops in. Use when the user says /video-style29, \"style 29\", \"Glass Widgets style\", or asks to edit a video with this look."
+description: "Edit a video in the AI Fantasy \u2192 Reveal style: You appear somewhere amazing (AI-generated from your own footage), then hard cut to the real you. Use when the user says /video-style29, \"style 29\", \"AI Fantasy \u2192 Reveal style\", or asks to edit a video with this look."
 ---
 
-# /video-style29: Glass Widgets
+# /video-style29: AI Fantasy → Reveal
 
-**Group:** Things behind me
+**Group:** Hooks and openers
 
-Smoked-glass phone widgets float in the room behind you: a clock, a song, a notification that drops in.
+You appear somewhere amazing (AI-generated from your own footage), then hard cut to the real you.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Clean captions; the notification carries the key line. |
-| Type | Inter (iOS feel) |
-| Palette | `#ffffff40` `#2c2f38` `#ffffff` |
-| Pacing | A widget animates on each point. |
-| Transitions | Notification drop-ins, glass blur. |
-| Sound | iPhone-style tap and ding. |
-| Best for | Tech, productivity, "day in my life", app tips. |
+| Captions | Bold captions. |
+| Type | Anton |
+| Palette | `#ff9a8b` `#a18cd1` `#3a3a3a` |
+| Pacing | Fantasy for 3–5 s, then hard cut to reality, then split-screen and method. |
+| Transitions | Hard cut, split-screen before/after. |
+| Sound | Dreamy music, record scratch at the reveal. |
+| Best for | AI tutorials, "how I made this", attention hooks. |
 
-**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
+**Needs:** Your footage plus AI image or video generation from it (Higgsfield is connected).
 
-**Watch out:** Very current and polished. Must feature real info (your real song, your real numbers).
+**Watch out:** Very strong hook and highly shareable. You must show the reveal so it isn't misleading.
 
-## Filming rule: white wall
-
-This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
-1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
-2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
-3. Build captions to the spec above (font, size, colors, animation, position).
-4. Add the motion moves from Pacing and Transitions at the moments the spec names.
-5. Add sound from the Sound line, then mix to the audio rule.
-6. Render and run the QA checklist.
-
-**Ways to produce it, best to simplest:**
-- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
-- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
-- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
+1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
+2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
+3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
+4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
+5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
+6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
 
 ## Rules for every edit (all styles)
 
@@ -56,5 +50,4 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/yassinebssl/claude-code-edits (GlassWidgets)
-- https://github.com/thisisfaizi/Video-Editing-Skill (Apple liquid-glass UI)
+- https://github.com/pycodebr/heditor (revelacao-ia style)

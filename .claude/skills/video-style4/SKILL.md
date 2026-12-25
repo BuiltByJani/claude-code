@@ -1,29 +1,31 @@
 ---
 name: video-style4
-description: "Edit a video in the Keynote Kinetic style: Clean white frame, one big word at a time, gradient keyword. Product-launch feel. Use when the user says /video-style4, \"style 4\", \"Keynote Kinetic style\", or asks to edit a video with this look."
+description: "Edit a video in the Documentary Explainer style: Black-and-white, film grain, serif italic captions and hand-drawn circles on the key word. Use when the user says /video-style4, \"style 4\", \"Documentary Explainer style\", or asks to edit a video with this look."
 ---
 
-# /video-style4: Keynote Kinetic
+# /video-style4: Documentary Explainer
 
-**Group:** Text and depth
+**Group:** Full caption and edit looks
 
-Clean white frame, one big word at a time, gradient keyword. Product-launch feel.
+Black-and-white, film grain, serif italic captions and hand-drawn circles on the key word.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | One huge word, tight letter-spacing, blur-in. Keywords get a blue-to-purple gradient. |
-| Type | Inter Black (SF Pro feel) |
-| Palette | `#f5f5f7` `#1d1d1f` `#0071e3` `#a24bff` |
-| Pacing | One word or short phrase per beat, timed to the voice. |
-| Transitions | Blur dissolves, smooth scale. |
-| Sound | Minimal piano or synth bed; soft swoosh on keywords. |
-| Best for | Product launches, recaps, year-in-review, offers. |
+| Captions | Serif italic, word by word. Keyword enters big with a blur, circled by a hand-drawn ellipse. |
+| Type | Playfair Display Italic |
+| Palette | `#ffffff` `#9a9a9a` `#2b2b2b` |
+| Pacing | Slow push-ins on archive-style images, 3–5 s each. |
+| Transitions | Blur transitions, paper-collage cutouts. |
+| Sound | Ambient score, paper and pen SFX. |
+| Best for | "The story of…", history, how-it-works breakdowns. |
 
-**Needs:** A script; footage optional.
+**Needs:** Voiceover plus archive-style images (AI-generated or licensed).
 
-**Watch out:** Looks premium and very clean. Hides your face for long stretches, so pair it with talking-head sections.
+**Watch out:** Builds authority fast and stands out on a Reels feed. Needs archive-style images (AI-generated or licensed), so it is slower to produce.
 
 
 ## How to apply it
@@ -53,4 +55,4 @@ Clean white frame, one big word at a time, gradient keyword. Product-launch feel
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/IskakovDamir/apple-motion (Apple recap measurements)
+- https://github.com/pycodebr/heditor (vox + documentario styles)

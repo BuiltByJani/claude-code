@@ -1,30 +1,35 @@
 ---
 name: video-style39
-description: "Edit a video in the Zoom Grid style: Pull back to a wall of your moments, glide across, then dive into another clip. Use when the user says /video-style39, \"style 39\", \"Zoom Grid style\", or asks to edit a video with this look."
+description: "Edit a video in the Multi-Plane Type style: A big slow word drifts behind you, a small fast word zips in front, and a label tracks your hand. Use when the user says /video-style39, \"style 39\", \"Multi-Plane Type style\", or asks to edit a video with this look."
 ---
 
-# /video-style39: Zoom Grid
+# /video-style39: Multi-Plane Type
 
-**Group:** Camera moves and transitions
+**Group:** Text and depth
 
-Pull back to a wall of your moments, glide across, then dive into another clip.
+A big slow word drifts behind you, a small fast word zips in front, and a label tracks your hand.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Clean captions. |
-| Type | Inter |
-| Palette | `#111111` `#7c4dff` `#ffd400` |
-| Pacing | Grid moment between sections. |
-| Transitions | Pull back, glide, dive in. |
-| Sound | Whooshes. |
-| Best for | Recaps, montages, "my year", multi-topic videos. |
+| Captions | Three layers: huge faded word behind, punchy accent word in front, tiny tracked tag. |
+| Type | Anton + Inter + mono tag |
+| Palette | `#ffffff` `#ff8a3d` `#1f222a` |
+| Pacing | Background word drifts the whole shot; front word zips in on the keyword. |
+| Transitions | Parallax slides. |
+| Sound | Whoosh on the front word. |
+| Best for | Hooks, title moments, "3 things" lists. |
 
-**Needs:** Several clips of you.
+**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
 
-**Watch out:** Great section transition. Needs several clips.
+**Watch out:** Looks like real motion design and gives depth to a flat talking head. Needs a cutout and careful timing.
 
+## Filming rule: white wall
+
+This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
@@ -53,4 +58,4 @@ Pull back to a wall of your moments, glide across, then dive into another clip.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/yassinebssl/claude-code-edits (ZoomGrid)
+- https://github.com/Rythamo8055/kinetic-typography-kit (multi-plane + tracking)

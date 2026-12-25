@@ -1,29 +1,31 @@
 ---
 name: video-style5
-description: "Edit a video in the Neon Glow style: Glowing pink and cyan captions over a darker grade. Night-time energy. Use when the user says /video-style5, \"style 5\", \"Neon Glow style\", or asks to edit a video with this look."
+description: "Edit a video in the Podcast Show style: Saturated set, ON AIR badge, live waveform and giant karaoke words. Use when the user says /video-style5, \"style 5\", \"Podcast Show style\", or asks to edit a video with this look."
 ---
 
-# /video-style5: Neon Glow
+# /video-style5: Podcast Show
 
 **Group:** Full caption and edit looks
 
-Glowing pink and cyan captions over a darker grade. Night-time energy.
+Saturated set, ON AIR badge, live waveform and giant karaoke words.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Uppercase, glowing magenta; keywords glow cyan. |
+| Captions | Giant uppercase karaoke, upper third. Active word yellow, rest dimmed. |
 | Type | Montserrat Black |
-| Palette | `#ff2bd6` `#22e4ff` `#12002b` `#ffffff` |
-| Pacing | Medium-fast, beat-synced cuts. |
-| Transitions | Light leaks, flash cuts. |
-| Sound | Synth or phonk beat. |
-| Best for | Nightlife, fitness, music, tech. |
+| Palette | `#c3195d` `#4a148c` `#ffd400` `#ffffff` |
+| Pacing | Cut on speaker change. Punch-in on the punchline. |
+| Transitions | Hard cuts, split-screen for two speakers. |
+| Sound | Voice only, light stinger at start and end. |
+| Best for | Podcast clips, interviews, panel or collab content. |
 
-**Needs:** Footage; looks best shot in darker light.
+**Needs:** Long-form conversation footage to clip.
 
-**Watch out:** Pops on a dark feed. Gets tiring fast if every video uses it.
+**Watch out:** Instantly says "clip from a show". Only use it if you actually have long-form conversations to clip.
 
 
 ## How to apply it
@@ -53,4 +55,4 @@ Glowing pink and cyan captions over a darker grade. Night-time energy.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (neon_glow subtitles)
+- https://github.com/pycodebr/heditor (podcast style)

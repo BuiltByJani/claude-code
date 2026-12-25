@@ -1,33 +1,32 @@
 ---
 name: video-style22
-description: "Edit a video in the Hologram style: You appear as a flickering holographic projection. Use when the user says /video-style22, \"style 22\", \"Hologram style\", or asks to edit a video with this look."
+description: "Edit a video in the Claymation style: Everything looks hand-sculpted from clay, with a slightly choppy stop-motion feel. Use when the user says /video-style22, \"style 22\", \"Claymation style\", or asks to edit a video with this look."
 ---
 
-# /video-style22: Hologram
+# /video-style22: Claymation
 
 **Group:** AI-generated looks
 
-You appear as a flickering holographic projection.
+Everything looks hand-sculpted from clay, with a slightly choppy stop-motion feel.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Typed monospace captions. |
-| Type | JetBrains Mono |
-| Palette | `#020b14` `#55ffff` `#00aaaa` |
-| Pacing | Steady, with flicker glitches. |
-| Transitions | Hologram flicker on/off. |
-| Sound | Sci-fi hum, data blips. |
-| Best for | AI and tech topics, futuristic announcements. |
+| Captions | Rounded friendly captions. |
+| Type | Luckiest Guy |
+| Palette | `#f6c6a8` `#e39b74` `#5aa9e6` |
+| Pacing | 12 fps stop-motion feel. |
+| Transitions | Squash-and-stretch pops. |
+| Sound | Playful foley, squishes. |
+| Best for | Explainers, brand mascots, lighthearted stories. |
 
-**Needs:** Footage with background removal, or AI scenes. Record on a plain white wall.
+**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
-**Watch out:** Cool, futuristic hook. A novelty for one-off posts.
+**Watch out:** Charming and stands out. Can read as childish for premium brands.
 
-## Filming rule: white wall
-
-This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
@@ -51,4 +50,4 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (hologram style)
+- https://github.com/su6osec/faceless-shorts (claymation style)

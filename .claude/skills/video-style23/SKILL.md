@@ -1,29 +1,31 @@
 ---
 name: video-style23
-description: "Edit a video in the Chalkboard Sketch style: Everything drawn in white chalk on a green board. Use when the user says /video-style23, \"style 23\", \"Chalkboard Sketch style\", or asks to edit a video with this look."
+description: "Edit a video in the 3D Animated Short style: Pixar-style 3D characters acting out the story while you narrate. Use when the user says /video-style23, \"style 23\", \"3D Animated Short style\", or asks to edit a video with this look."
 ---
 
-# /video-style23: Chalkboard Sketch
+# /video-style23: 3D Animated Short
 
 **Group:** AI-generated looks
 
-Everything drawn in white chalk on a green board.
+Pixar-style 3D characters acting out the story while you narrate.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Handwritten captions. |
-| Type | Caveat |
-| Palette | `#23352b` `#eeeeee` `#ffe28a` |
-| Pacing | Drawings appear as you explain. |
-| Transitions | Erase-and-redraw. |
-| Sound | Chalk scratches. |
-| Best for | Teaching, frameworks, simple explainers. |
+| Captions | Bold captions. |
+| Type | Anton |
+| Palette | `#fff1c7` `#d08f4f` `#3d7bfd` |
+| Pacing | New shot every 2–3 s, curiosity-loop script. |
+| Transitions | Camera moves through a 3D set. |
+| Sound | Cinematic score, foley. |
+| Best for | "What happens if…" explainers, storytime, faceless channels. |
 
 **Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
-**Watch out:** Friendly and clear for teaching. Feels like school, which can lower perceived value for premium offers.
+**Watch out:** One of the most viral faceless formats right now. Costs the most AI credits per video.
 
 
 ## How to apply it
@@ -48,4 +50,5 @@ Everything drawn in white chalk on a green board.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (chalkboard style)
+- https://github.com/thuann-vn/claude-3d-animated-shorts (3D story shorts)
+- https://github.com/Anil-matcha/zack-d-films-ai-video-generator (3D explainer shorts)

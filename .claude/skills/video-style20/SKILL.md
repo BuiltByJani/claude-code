@@ -1,39 +1,44 @@
 ---
 name: video-style20
-description: "Edit a video in the Synthwave Sunset style: 80s sunset, neon grid floor, retro chrome. Use when the user says /video-style20, \"style 20\", \"Synthwave Sunset style\", or asks to edit a video with this look."
+description: "Edit a video in the Isometric Build style: A miniature isometric world lights up piece by piece as you talk. Use when the user says /video-style20, \"style 20\", \"Isometric Build style\", or asks to edit a video with this look."
 ---
 
-# /video-style20: Synthwave Sunset
+# /video-style20: Isometric Build
 
-**Group:** AI-generated looks
+**Group:** Camera moves and transitions
 
-80s sunset, neon grid floor, retro chrome.
+A miniature isometric world lights up piece by piece as you talk.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Neon captions. |
-| Type | Montserrat Black |
-| Palette | `#2b1055` `#d53a9d` `#ffd319` `#01cdfe` |
-| Pacing | Medium, music-driven. |
-| Transitions | VHS rewinds, grid zooms. |
-| Sound | Synthwave. |
-| Best for | Music, nostalgia, aesthetic edits. |
+| Captions | Clean captions. |
+| Type | Inter |
+| Palette | `#141a2e` `#2c3a66` `#ffd166` |
+| Pacing | A block lights up per point. |
+| Transitions | Camera orbits, blocks assemble. |
+| Sound | Click and hum on each block. |
+| Best for | Business systems, "how my company works", processes. |
 
-**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
+**Needs:** A script that walks through a system; 3D or AI assets.
 
-**Watch out:** Instant mood. Very dated if it doesn't fit your brand.
+**Watch out:** Looks like a big-budget ad. Needs 3D or AI assets; not a quick edit.
 
 
 ## How to apply it
 
-1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
-2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
-3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
-4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
-5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
-6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
+This is a **technique**, not a full look. It goes on top of a full style.
+- If the user names a base style ("/video-style58 with /video-style61"), use that.
+- If they don't, use **/video-style58 (Impact Peaks)** as the base and say so in one line.
+
+1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
+2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
+3. Build the move to the spec above, sync it to the music beat or a spoken keyword, add its sound effect, then run the QA checklist.
+
+**Tools:** Remotion or HyperFrames render here, Eddie AI, or manual steps for CapCut / Premiere with exact timings.
 
 ## Rules for every edit (all styles)
 
@@ -48,4 +53,4 @@ description: "Edit a video in the Synthwave Sunset style: 80s sunset, neon grid 
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (synthwave / vaporwave)
+- https://github.com/pycodebr/heditor (predio-24h ad format)

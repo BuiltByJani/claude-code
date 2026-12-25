@@ -1,33 +1,32 @@
 ---
 name: video-style45
-description: "Edit a video in the Metaphor Diagrams style: Bold blue background with white line diagrams drawn behind you for every idea. Use when the user says /video-style45, \"style 45\", \"Metaphor Diagrams style\", or asks to edit a video with this look."
+description: "Edit a video in the Glass Graph style: A frosted-glass card floats at chest height; your number counts up and the line draws. Use when the user says /video-style45, \"style 45\", \"Glass Graph style\", or asks to edit a video with this look."
 ---
 
-# /video-style45: Metaphor Diagrams
+# /video-style45: Glass Graph
 
-**Group:** Things behind me
+**Group:** Layouts
 
-Bold blue background with white line diagrams drawn behind you for every idea.
+A frosted-glass card floats at chest height; your number counts up and the line draws.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Italic serif captions. |
-| Type | Playfair Display Italic + mono labels |
-| Palette | `#1747d6` `#ffffff` `#0c0c0c` |
-| Pacing | A new diagram per idea, drawn as you speak. |
-| Transitions | Lines draw on and off. |
-| Sound | Pen strokes, soft clicks. |
-| Best for | Ideas, frameworks, thought leadership. |
+| Captions | Glass card with stat; clean captions. |
+| Type | Inter Black + mono labels |
+| Palette | `#ffffff22` `#4fd18b` `#2c2f38` |
+| Pacing | Card appears on the number you say. |
+| Transitions | Glass slide-up, line draw. |
+| Sound | Counting ticks, success chime. |
+| Best for | Results, growth stories, case studies. |
 
-**Needs:** Footage on a plain background (one fixed seat), vertical. Record on a plain white wall.
+**Needs:** Footage plus your real numbers.
 
-**Watch out:** Makes abstract ideas visual and looks like a series. Needs the speaker on a plain background to key out.
+**Watch out:** Proof without breaking the vibe. Numbers must be real.
 
-## Filming rule: white wall
-
-This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
@@ -56,4 +55,5 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/nopefallacy/origami-blue (metaphor diagrams behind the speaker)
+- https://github.com/yassinebssl/claude-code-edits (GlassGraph)
+- https://github.com/thisisfaizi/Video-Editing-Skill (glowing stat numbers)

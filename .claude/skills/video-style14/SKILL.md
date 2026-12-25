@@ -1,39 +1,44 @@
 ---
 name: video-style14
-description: "Edit a video in the Hand-Painted Anime style: Your scenes turned into cel-shaded anime with painted skies and speed lines. Use when the user says /video-style14, \"style 14\", \"Hand-Painted Anime style\", or asks to edit a video with this look."
+description: "Edit a video in the Mask Transition style: Something passes in front of the lens (a pole, a person, your hand) and reveals a new scene. Use when the user says /video-style14, \"style 14\", \"Mask Transition style\", or asks to edit a video with this look."
 ---
 
-# /video-style14: Hand-Painted Anime
+# /video-style14: Mask Transition
 
-**Group:** AI-generated looks
+**Group:** Camera moves and transitions
 
-Your scenes turned into cel-shaded anime with painted skies and speed lines.
+Something passes in front of the lens (a pole, a person, your hand) and reveals a new scene.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Bold captions. |
-| Type | Anton |
-| Palette | `#7ec8ff` `#ffd1e8` `#ff4f81` `#9be38f` |
-| Pacing | Story beats every 2–3 s. |
-| Transitions | Speed-line flashes, wipes. |
-| Sound | Orchestral or lo-fi score. |
-| Best for | Storytime, motivation, "main character" content. |
+| Captions | Clean captions. |
+| Type | Inter |
+| Palette | `#111111` `#90e0ef` `#f4a261` |
+| Pacing | One reveal per scene change. |
+| Transitions | Object-wipe masks. |
+| Sound | Swoosh synced to the wipe. |
+| Best for | Travel, real estate, fashion, "walk into a new place" edits. |
 
-**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
+**Needs:** Two clips filmed passing the same kind of object.
 
-**Watch out:** Huge share potential and very eye-catching. Character consistency across shots is the hard part.
+**Watch out:** Looks expensive and gets saves. Needs planned filming: you walk past an object in both clips.
 
 
 ## How to apply it
 
-1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
-2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
-3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
-4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
-5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
-6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
+This is a **technique**, not a full look. It goes on top of a full style.
+- If the user names a base style ("/video-style58 with /video-style61"), use that.
+- If they don't, use **/video-style58 (Impact Peaks)** as the base and say so in one line.
+
+1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
+2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
+3. Build the move to the spec above, sync it to the music beat or a spoken keyword, add its sound effect, then run the QA checklist.
+
+**Tools:** Remotion or HyperFrames render here, Eddie AI, or manual steps for CapCut / Premiere with exact timings.
 
 ## Rules for every edit (all styles)
 
@@ -48,5 +53,4 @@ Your scenes turned into cel-shaded anime with painted skies and speed lines.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (illustration styles)
-- https://github.com/animeblip-ai/animeblip-showrunner-skill (consistent characters)
+- https://github.com/su6osec/faceless-shorts (wipe transitions)

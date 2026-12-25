@@ -1,29 +1,24 @@
 ---
 name: video-style37
-description: "Edit a video in the Billboard Pull-Back style: The camera pulls back to reveal your video playing on a city billboard at night. Use when the user says /video-style37, \"style 37\", \"Billboard Pull-Back style\", or asks to edit a video with this look."
+description: "Edit a video in the Photodump Story style: Fast photodump of your real week with captions and one line that ties it together. Use when the user says /video-style37, \"style 37\", \"Photodump Story style\", or asks to edit a video with this look."
 ---
 
-# /video-style37: Billboard Pull-Back
+# /video-style37: Photodump Story
 
-**Group:** Camera moves and transitions
+**Group:** Full caption and edit looks
 
-The camera pulls back to reveal your video playing on a city billboard at night.
+Fast photodump of your real week with captions and one line that ties it together.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Clean captions before the pull. |
-| Type | Inter |
-| Palette | `#0b1020` `#ffd166` `#1b2142` |
-| Pacing | Pull back at the end or on the big claim. |
-| Transitions | Long pull-back. |
-| Sound | City ambience, crowd swell. |
-| Best for | Endings, milestones, "this is going big". |
+| Look | Fast photodump of your real week with captions and one line that ties it together. |
+| Best for | Day-in-the-life, honest weeks |
 
-**Needs:** Any footage; the city is generated.
-
-**Watch out:** Feels huge. Use as an ending, not every video.
+**Needs:** Your own photos and footage.
 
 
 ## How to apply it
@@ -50,7 +45,6 @@ The camera pulls back to reveal your video playing on a city billboard at night.
 - **Check needs first.** Read the "Needs" line before touching footage. If anything is missing, tell the user right away in one message, listing everything missing at once. Don't start and stop later.
 - **QA before delivery:** watch the full render once at phone size. Check caption spelling against the audio, no caption sits in a safe zone, no frozen frames, no audio clipping, and the hook lands in the first 1.5 s.
 
-## Sources
+## Source
 
-Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/yassinebssl/claude-code-edits (Billboard)
+From the creator's own Mac style list (Social Media Dashboard command pack).

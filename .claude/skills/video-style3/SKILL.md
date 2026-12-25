@@ -1,29 +1,31 @@
 ---
 name: video-style3
-description: "Edit a video in the Variety Show Pop style: Interview clips dressed like a TV variety show: key-phrase cards, emoji stickers, chapter titles. Use when the user says /video-style3, \"style 3\", \"Variety Show Pop style\", or asks to edit a video with this look."
+description: "Edit a video in the Karaoke Line style: A full caption line on screen with the spoken word lit up as you talk. Use when the user says /video-style3, \"style 3\", \"Karaoke Line style\", or asks to edit a video with this look."
 ---
 
-# /video-style3: Variety Show Pop
+# /video-style3: Karaoke Line
 
 **Group:** Full caption and edit looks
 
-Interview clips dressed like a TV variety show: key-phrase cards, emoji stickers, chapter titles.
+A full caption line on screen with the spoken word lit up as you talk.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Key phrases pop out as rotated sticker cards; normal captions underneath. |
-| Type | Inter Black |
-| Palette | `#ffe066` `#ff6fb5` `#e91e63` `#ffffff` |
-| Pacing | Follows the conversation, with a sticker or card every 3–4 s. |
-| Transitions | Chapter title cards between topics. |
-| Sound | Cartoon boings, laugh-track-style stingers. |
-| Best for | Podcast and interview clips, collabs, funny moments. |
+| Captions | 3–5 words visible, active word highlighted with a purple pill. |
+| Type | Montserrat ExtraBold / Inter Black |
+| Palette | `#ffffff` `#7c4dff` `#11131a` |
+| Pacing | Medium. Silence cuts, occasional slow push-in. |
+| Transitions | Hard cuts, soft crossfade between sections. |
+| Sound | Light music bed, minimal SFX. |
+| Best for | Tutorials and 45–90 s explainers where people need to follow every word. |
 
-**Needs:** Interview or podcast footage.
+**Needs:** Your talking-head footage.
 
-**Watch out:** Makes plain interview footage fun to watch. Can tip into cheesy for serious topics.
+**Watch out:** The most readable style and good for sound-off viewers. The least eye-catching in the first second.
 
 
 ## How to apply it
@@ -53,4 +55,5 @@ Interview clips dressed like a TV variety show: key-phrase cards, emoji stickers
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/op7418/Video-Wrapper-Skills (variety-show effects)
+- https://github.com/remotion-dev/template-tiktok (official template)
+- https://github.com/mrpaidsocial/mrpaidsocial-video-editor-agent (reel-recut)

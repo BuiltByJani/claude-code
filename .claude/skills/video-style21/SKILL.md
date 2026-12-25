@@ -1,29 +1,31 @@
 ---
 name: video-style21
-description: "Edit a video in the Anamorphic Epic style: Blockbuster teal-and-orange color grade with letterbox bars. Use when the user says /video-style21, \"style 21\", \"Anamorphic Epic style\", or asks to edit a video with this look."
+description: "Edit a video in the Hand-Painted Anime style: Your scenes turned into cel-shaded anime with painted skies and speed lines. Use when the user says /video-style21, \"style 21\", \"Hand-Painted Anime style\", or asks to edit a video with this look."
 ---
 
-# /video-style21: Anamorphic Epic
+# /video-style21: Hand-Painted Anime
 
 **Group:** AI-generated looks
 
-Blockbuster teal-and-orange color grade with letterbox bars.
+Your scenes turned into cel-shaded anime with painted skies and speed lines.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Clean serif captions. |
-| Type | Cinzel |
-| Palette | `#0f4c5c` `#e36414` `#000000` |
-| Pacing | Slow, cinematic holds. |
-| Transitions | Lens flares, fades to black. |
-| Sound | Epic orchestral. |
-| Best for | Travel, transformations, launches, "movie trailer of my life". |
+| Captions | Bold captions. |
+| Type | Anton |
+| Palette | `#7ec8ff` `#ffd1e8` `#ff4f81` `#9be38f` |
+| Pacing | Story beats every 2–3 s. |
+| Transitions | Speed-line flashes, wipes. |
+| Sound | Orchestral or lo-fi score. |
+| Best for | Storytime, motivation, "main character" content. |
 
-**Needs:** Your footage graded, or AI scenes for faceless versions.
+**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
-**Watch out:** Makes anything look like a movie. Common look; it's the grade, not the idea, so the story has to carry it.
+**Watch out:** Huge share potential and very eye-catching. Character consistency across shots is the hard part.
 
 
 ## How to apply it
@@ -48,4 +50,5 @@ Blockbuster teal-and-orange color grade with letterbox bars.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (teal_orange / anamorphic_epic)
+- https://github.com/su6osec/faceless-shorts (illustration styles)
+- https://github.com/animeblip-ai/animeblip-showrunner-skill (consistent characters)

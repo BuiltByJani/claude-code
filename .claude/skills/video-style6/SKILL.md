@@ -1,29 +1,31 @@
 ---
 name: video-style6
-description: "Edit a video in the Gravity Blocks style: Every key idea is a block with the word on it that falls and lands on the beat. Use when the user says /video-style6, \"style 6\", \"Gravity Blocks style\", or asks to edit a video with this look."
+description: "Edit a video in the Text Thread style: Your lines arrive as chat messages; the screen becomes a messaging app. Use when the user says /video-style6, \"style 6\", \"Text Thread style\", or asks to edit a video with this look."
 ---
 
-# /video-style6: Gravity Blocks
+# /video-style6: Text Thread
 
-**Group:** Text and depth
+**Group:** Full caption and edit looks
 
-Every key idea is a block with the word on it that falls and lands on the beat.
+Your lines arrive as chat messages; the screen becomes a messaging app.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Words printed on blocks drop from above and bounce. |
-| Type | Inter ExtraBold |
-| Palette | `#ffffff` `#111111` `#ff8a3d` |
-| Pacing | One block per concept; the big point lands like a heavy block. |
-| Transitions | Blocks scatter, then stack into a tower. |
-| Sound | Thuds and impacts timed to each landing. |
-| Best for | Explaining problems vs. solutions, frameworks, lists. |
+| Captions | Each phrase becomes a message bubble; replies come back on the other side. |
+| Type | Inter / system UI |
+| Palette | `#0a84ff` `#e5e5ea` `#f2f2f7` |
+| Pacing | One bubble per phrase, timed to speech. |
+| Transitions | Thread scroll, cut to video-call view. |
+| Sound | Message send and receive sounds. |
+| Best for | Story content, DM breakdowns, client-conversation stories, faceless posts. |
 
-**Needs:** Talking-head footage plus a clear list or framework in the script.
+**Needs:** A script written as a conversation.
 
-**Watch out:** Very satisfying to watch and great for lists. Takes longer to produce than caption styles.
+**Watch out:** Very high completion for story content because people read to the end. Gimmicky if used every week.
 
 
 ## How to apply it
@@ -53,4 +55,4 @@ Every key idea is a block with the word on it that falls and lands on the beat.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/pycodebr/heditor (gravidade style)
+- https://github.com/pycodebr/heditor (chat style)

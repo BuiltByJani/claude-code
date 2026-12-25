@@ -1,29 +1,31 @@
 ---
 name: video-style1
-description: "Edit a video in the Bold Punch style: Huge 2-word captions with a yellow keyword and a punch-in zoom on every key word. Use when the user says /video-style1, \"style 1\", \"Bold Punch style\", or asks to edit a video with this look."
+description: "Edit a video in the Cinematic Trailer style: Letterbox, cold teal grade, black cards and silence before every impact. Use when the user says /video-style1, \"style 1\", \"Cinematic Trailer style\", or asks to edit a video with this look."
 ---
 
-# /video-style1: Bold Punch
+# /video-style1: Cinematic Trailer
 
 **Group:** Full caption and edit looks
 
-Huge 2-word captions with a yellow keyword and a punch-in zoom on every key word.
+Letterbox, cold teal grade, black cards and silence before every impact.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | 1–3 words, ALL CAPS, lower-center. Keyword yellow. Pop-in 160 ms. |
-| Type | Anton / Montserrat Black |
-| Palette | `#ffffff` `#000000` `#ffe600` |
-| Pacing | Silence cut on every gap over 0.25 s. Punch-in zoom 110–120% on keywords, every 3–5 s. |
-| Transitions | Hard cuts only. |
-| Sound | Pop or whoosh on each zoom, music bed at −22 dB under the voice. |
-| Best for | Talking-head education, hot takes, business tips. |
+| Captions | Wide-tracked serif titles revealed letter by letter on black cards. |
+| Type | Cinzel / trailer serif |
+| Palette | `#0e2730` `#163c46` `#e9f3f5` `#000000` |
+| Pacing | Dry cuts between speaker and black. Dramatic pauses inserted into the speech. |
+| Transitions | Cut to black, light-sweep title reveals. |
+| Sound | Layered score: suspense → build → silence → hit. |
+| Best for | Launches, announcements, transformations, before/after. |
 
-**Needs:** Your talking-head footage.
+**Needs:** Footage plus B-roll and a launch moment.
 
-**Watch out:** The most proven retention format for talking heads. The catch: half of Instagram uses it, so it reads as generic unless your hook carries the video.
+**Watch out:** Huge payoff for a big moment. Too heavy for daily posting, and it needs B-roll.
 
 
 ## How to apply it
@@ -53,5 +55,4 @@ Huge 2-word captions with a yellow keyword and a punch-in zoom on every key word
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/nicolaigaina/ai-video-captions (Hormozi preset)
-- https://github.com/Upload-Post/avatar-mix (Hormozi captions)
+- https://github.com/pycodebr/heditor (trailer style)
