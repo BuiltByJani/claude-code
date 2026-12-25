@@ -1,39 +1,44 @@
 ---
 name: video-style15
-description: "Edit a video in the Claymation style: Everything looks hand-sculpted from clay, with a slightly choppy stop-motion feel. Use when the user says /video-style15, \"style 15\", \"Claymation style\", or asks to edit a video with this look."
+description: "Edit a video in the Split-Screen Triptych style: Three versions side by side: before / during / after, or three angles. Use when the user says /video-style15, \"style 15\", \"Split-Screen Triptych style\", or asks to edit a video with this look."
 ---
 
-# /video-style15: Claymation
+# /video-style15: Split-Screen Triptych
 
-**Group:** AI-generated looks
+**Group:** Camera moves and transitions
 
-Everything looks hand-sculpted from clay, with a slightly choppy stop-motion feel.
+Three versions side by side: before / during / after, or three angles.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Rounded friendly captions. |
-| Type | Luckiest Guy |
-| Palette | `#f6c6a8` `#e39b74` `#5aa9e6` |
-| Pacing | 12 fps stop-motion feel. |
-| Transitions | Squash-and-stretch pops. |
-| Sound | Playful foley, squishes. |
-| Best for | Explainers, brand mascots, lighthearted stories. |
+| Captions | Clean captions. |
+| Type | Inter |
+| Palette | `#ff6b6b` `#4dabf7` `#51cf66` |
+| Pacing | Panels light up in sequence. |
+| Transitions | Panels slide in. |
+| Sound | Click on each panel. |
+| Best for | Comparisons, reactions, "3 ways to…". |
 
-**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
+**Needs:** Two or three related clips.
 
-**Watch out:** Charming and stands out. Can read as childish for premium brands.
+**Watch out:** Great for comparisons. Faces get small on a phone, so keep it short.
 
 
 ## How to apply it
 
-1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
-2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
-3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
-4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
-5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
-6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
+This is a **technique**, not a full look. It goes on top of a full style.
+- If the user names a base style ("/video-style58 with /video-style61"), use that.
+- If they don't, use **/video-style58 (Impact Peaks)** as the base and say so in one line.
+
+1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
+2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
+3. Build the move to the spec above, sync it to the music beat or a spoken keyword, add its sound effect, then run the QA checklist.
+
+**Tools:** Remotion or HyperFrames render here, Eddie AI, or manual steps for CapCut / Premiere with exact timings.
 
 ## Rules for every edit (all styles)
 
@@ -48,4 +53,4 @@ Everything looks hand-sculpted from clay, with a slightly choppy stop-motion fee
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (claymation style)
+- https://github.com/pycodebr/heditor (keynote / stories formats)

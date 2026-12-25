@@ -1,39 +1,44 @@
 ---
 name: video-style17
-description: "Edit a video in the Cyberpunk City style: Neon city at night with chromatic glitches. Use when the user says /video-style17, \"style 17\", \"Cyberpunk City style\", or asks to edit a video with this look."
+description: "Edit a video in the Infinite Zoom-Through style: The camera keeps zooming into the next scene without stopping. Use when the user says /video-style17, \"style 17\", \"Infinite Zoom-Through style\", or asks to edit a video with this look."
 ---
 
-# /video-style17: Cyberpunk City
+# /video-style17: Infinite Zoom-Through
 
-**Group:** AI-generated looks
+**Group:** Hooks and openers
 
-Neon city at night with chromatic glitches.
+The camera keeps zooming into the next scene without stopping.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Neon glow captions. |
-| Type | Montserrat Black |
-| Palette | `#12002b` `#ff2bd6` `#08f7fe` |
-| Pacing | Fast, beat-synced. |
-| Transitions | Glitch cuts. |
-| Sound | Synthwave, phonk. |
-| Best for | Tech, AI, futuristic topics, music. |
+| Captions | Bold captions. |
+| Type | Anton |
+| Palette | `#ffffff` `#1a1c22` |
+| Pacing | Continuous forward motion. |
+| Transitions | Zoom-throughs between every shot. |
+| Sound | Rising whooshes. |
+| Best for | Hooks, travel montages, "going deeper" storytelling. |
 
-**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
+**Needs:** Several clips or AI images.
 
-**Watch out:** Strong visual identity for tech and AI topics. A cliché if you aren't in that space.
+**Watch out:** Hypnotic hook. Can cause motion sickness if it runs more than a few seconds.
 
 
 ## How to apply it
 
-1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
-2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
-3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
-4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
-5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
-6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
+This is a **technique**, not a full look. It goes on top of a full style.
+- If the user names a base style ("/video-style58 with /video-style61"), use that.
+- If they don't, use **/video-style58 (Impact Peaks)** as the base and say so in one line.
+
+1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
+2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
+3. Build the move to the spec above, sync it to the music beat or a spoken keyword, add its sound effect, then run the QA checklist.
+
+**Tools:** Remotion or HyperFrames render here, Eddie AI, or manual steps for CapCut / Premiere with exact timings.
 
 ## Rules for every edit (all styles)
 
@@ -48,4 +53,4 @@ Neon city at night with chromatic glitches.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (cyberpunk_glitch)
+- https://github.com/su6osec/faceless-shorts (impact zoom-in transition)

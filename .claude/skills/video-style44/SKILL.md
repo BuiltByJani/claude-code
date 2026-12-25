@@ -1,29 +1,31 @@
 ---
 name: video-style44
-description: "Edit a video in the Space Tunnel style: A 3D shard tunnel rushes toward you, built on the beat, then opens into the reveal. Use when the user says /video-style44, \"style 44\", \"Space Tunnel style\", or asks to edit a video with this look."
+description: "Edit a video in the Over-the-Shoulder Before/After style: The camera pushes over each shoulder while BEFORE and AFTER cards pop behind you. Use when the user says /video-style44, \"style 44\", \"Over-the-Shoulder Before/After style\", or asks to edit a video with this look."
 ---
 
-# /video-style44: Space Tunnel
+# /video-style44: Over-the-Shoulder Before/After
 
-**Group:** Hooks and openers
+**Group:** Layouts
 
-A 3D shard tunnel rushes toward you, built on the beat, then opens into the reveal.
+The camera pushes over each shoulder while BEFORE and AFTER cards pop behind you.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Bold captions. |
-| Type | Anton |
-| Palette | `#7c4dff` `#22e4ff` `#0a0a1a` |
-| Pacing | Tunnel builds over 2–4 s, then reveal. |
-| Transitions | Fly-through. |
-| Sound | Rising riser into a drop. |
-| Best for | Reveals, launches, hype moments. |
+| Captions | Two contrasting cards; captions below. |
+| Type | Inter Black |
+| Palette | `#ffffff` `#c62828` `#111111` `#4fd18b` |
+| Pacing | Push left for before, right for after. |
+| Transitions | Camera push, card pops. |
+| Sound | Two contrasting hits. |
+| Best for | Transformations, comparisons, results. |
 
-**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
+**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Your real before/after. Record on a plain white wall.
 
-**Watch out:** Huge energy. A one-time moment per video.
+**Watch out:** Makes before/after clear and fun. Only fits content with a real before and after.
 
 ## Filming rule: white wall
 
@@ -56,4 +58,4 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/yicoconut/cutcipe-skills (space-tunnel)
+- https://github.com/yassinebssl/claude-code-edits (OverTheShoulder)

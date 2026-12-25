@@ -1,36 +1,38 @@
 ---
 name: video-style12
-description: "Edit a video in the Animated Map Route style: A route draws itself across a map, Vox-documentary style. Use when the user says /video-style12, \"style 12\", \"Animated Map Route style\", or asks to edit a video with this look."
+description: "Edit a video in the Whip-Pan Transitions style: A fast blurred swipe hides the cut into a new scene. Use when the user says /video-style12, \"style 12\", \"Whip-Pan Transitions style\", or asks to edit a video with this look."
 ---
 
-# /video-style12: Animated Map Route
+# /video-style12: Whip-Pan Transitions
 
-**Group:** Things behind me
+**Group:** Camera moves and transitions
 
-A route draws itself across a map, Vox-documentary style.
+A fast blurred swipe hides the cut into a new scene.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Serif italic captions. |
-| Type | Playfair Display Italic |
-| Palette | `#111a24` `#ffd166` `#ef476f` |
-| Pacing | Route draws as you talk about places. |
-| Transitions | Map zooms between locations. |
-| Sound | Soft ambient, pin drops. |
-| Best for | Travel, business expansion stories, history. |
+| Captions | Bold captions. |
+| Type | Anton |
+| Palette | `#ffffff` `#ffe600` |
+| Pacing | A whip between every scene or outfit change. |
+| Transitions | Whip pans with motion blur. |
+| Sound | Whoosh on every whip. |
+| Best for | Outfit changes, travel, before/after, multiple locations. |
 
-**Needs:** A script that mentions places.
+**Needs:** Clips filmed with a camera swipe at each end.
 
-**Watch out:** Adds authority and context. Only useful when your story moves between places.
+**Watch out:** Classic for a reason. Needs you to film a matching swipe at the end of one clip and the start of the next.
 
 
 ## How to apply it
 
 This is a **technique**, not a full look. It goes on top of a full style.
-- If the user names a base style ("/video-style2 with /video-style7"), use that.
-- If they don't, use **/video-style2 (Impact Peaks)** as the base and say so in one line.
+- If the user names a base style ("/video-style58 with /video-style61"), use that.
+- If they don't, use **/video-style58 (Impact Peaks)** as the base and say so in one line.
 
 1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
 2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
@@ -51,5 +53,4 @@ This is a **technique**, not a full look. It goes on top of a full style.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/iart-ai/motion-skills (map-animation-skills)
-- https://github.com/pycodebr/heditor (vox style)
+- https://github.com/su6osec/faceless-shorts (slide transitions)

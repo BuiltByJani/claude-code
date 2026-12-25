@@ -1,29 +1,31 @@
 ---
 name: video-style2
-description: "Edit a video in the Impact Peaks style: Calm, organized frame with 2\u20133 coordinated peaks: giant type, flash, zoom and hit at once. Use when the user says /video-style2, \"style 2\", \"Impact Peaks style\", or asks to edit a video with this look."
+description: "Edit a video in the Clean Minimal style: Small lowercase captions, warm film grade, music forward. Premium and quiet. Use when the user says /video-style2, \"style 2\", \"Clean Minimal style\", or asks to edit a video with this look."
 ---
 
-# /video-style2: Impact Peaks
+# /video-style2: Clean Minimal
 
 **Group:** Full caption and edit looks
 
-Calm, organized frame with 2–3 coordinated peaks: giant type, flash, zoom and hit at once.
+Small lowercase captions, warm film grade, music forward. Premium and quiet.
+
+From the creator's Mac style list (not one of the 49 picked on the Video Style Board).
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Small clean captions most of the time. On the 2–3 key phrases, a full-screen word slams in. |
-| Type | Inter for body, Anton for peaks |
-| Palette | `#ffffff` `#ff8a3d` `#20262e` |
-| Pacing | Steady, then synchronized spikes of type + sound + zoom on the core lines. |
-| Transitions | Hard cuts, white flash on peaks. |
-| Sound | Silence → impact hit on each peak. |
-| Best for | Authority content, business, coaching, opinion pieces. |
+| Captions | Lowercase sentence fragments, small, bottom. Soft 350 ms fade. No outline. |
+| Type | Inter Medium |
+| Palette | `#ffffff` `#d9b99b` `#8a6a55` |
+| Pacing | Slower. Lets shots breathe 2–4 s. J-cuts (audio leads the picture). |
+| Transitions | Match cuts, dissolves. |
+| Sound | Music carries the mood; voice sits on top; almost no SFX. |
+| Best for | Lifestyle, aesthetic, luxury, personal brand, day-in-the-life. |
 
-**Needs:** Your talking-head footage.
+**Needs:** Footage with a strong first frame, plus licensed music.
 
-**Watch out:** My pick for a signature look. It keeps Bold Punch's retention but looks more deliberate and less like everyone else.
+**Watch out:** Looks expensive. Weakest scroll-stopper of the twelve: it only works if your first frame is visually strong on its own.
 
 
 ## How to apply it
@@ -53,4 +55,5 @@ Calm, organized frame with 2–3 coordinated peaks: giant type, flash, zoom and 
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/pycodebr/heditor (impacto style)
+- https://github.com/nicolaigaina/ai-video-captions (Minimal preset)
+- https://github.com/nopefallacy/vertical-video-editing-skills (vibe-life style)

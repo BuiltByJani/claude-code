@@ -1,42 +1,46 @@
 ---
 name: video-style9
-description: "Edit a video in the Mask Transition style: Something passes in front of the lens (a pole, a person, your hand) and reveals a new scene. Use when the user says /video-style9, \"style 9\", \"Mask Transition style\", or asks to edit a video with this look."
+description: "Edit a video in the Variety Show Pop style: Interview clips dressed like a TV variety show: key-phrase cards, emoji stickers, chapter titles. Use when the user says /video-style9, \"style 9\", \"Variety Show Pop style\", or asks to edit a video with this look."
 ---
 
-# /video-style9: Mask Transition
+# /video-style9: Variety Show Pop
 
-**Group:** Camera moves and transitions
+**Group:** Full caption and edit looks
 
-Something passes in front of the lens (a pole, a person, your hand) and reveals a new scene.
+Interview clips dressed like a TV variety show: key-phrase cards, emoji stickers, chapter titles.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Clean captions. |
-| Type | Inter |
-| Palette | `#111111` `#90e0ef` `#f4a261` |
-| Pacing | One reveal per scene change. |
-| Transitions | Object-wipe masks. |
-| Sound | Swoosh synced to the wipe. |
-| Best for | Travel, real estate, fashion, "walk into a new place" edits. |
+| Captions | Key phrases pop out as rotated sticker cards; normal captions underneath. |
+| Type | Inter Black |
+| Palette | `#ffe066` `#ff6fb5` `#e91e63` `#ffffff` |
+| Pacing | Follows the conversation, with a sticker or card every 3–4 s. |
+| Transitions | Chapter title cards between topics. |
+| Sound | Cartoon boings, laugh-track-style stingers. |
+| Best for | Podcast and interview clips, collabs, funny moments. |
 
-**Needs:** Two clips filmed passing the same kind of object.
+**Needs:** Interview or podcast footage.
 
-**Watch out:** Looks expensive and gets saves. Needs planned filming: you walk past an object in both clips.
+**Watch out:** Makes plain interview footage fun to watch. Can tip into cheesy for serious topics.
 
 
 ## How to apply it
 
-This is a **technique**, not a full look. It goes on top of a full style.
-- If the user names a base style ("/video-style2 with /video-style7"), use that.
-- If they don't, use **/video-style2 (Impact Peaks)** as the base and say so in one line.
+1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
+2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
+3. Build captions to the spec above (font, size, colors, animation, position).
+4. Add the motion moves from Pacing and Transitions at the moments the spec names.
+5. Add sound from the Sound line, then mix to the audio rule.
+6. Render and run the QA checklist.
 
-1. Check the footage can support the technique (see Needs). If the clips weren't filmed for it, say so before editing and offer the closest move that works with what they have.
-2. Mark where the technique lands: hook, topic changes, beat drops. Use it 2–4 times in a 30–60 s Reel, not on every cut.
-3. Build the move to the spec above, sync it to the music beat or a spoken keyword, add its sound effect, then run the QA checklist.
-
-**Tools:** Remotion or HyperFrames render here, Eddie AI, or manual steps for CapCut / Premiere with exact timings.
+**Ways to produce it, best to simplest:**
+- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
+- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
+- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
 
 ## Rules for every edit (all styles)
 
@@ -51,4 +55,4 @@ This is a **technique**, not a full look. It goes on top of a full style.
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/su6osec/faceless-shorts (wipe transitions)
+- https://github.com/op7418/Video-Wrapper-Skills (variety-show effects)

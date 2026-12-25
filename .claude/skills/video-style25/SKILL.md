@@ -1,29 +1,31 @@
 ---
 name: video-style25
-description: "Edit a video in the Teleport Clone style: Every sentence you're in a new place: desert, city, beach. AI places you there, synced to your voice. Use when the user says /video-style25, \"style 25\", \"Teleport Clone style\", or asks to edit a video with this look."
+description: "Edit a video in the Watercolor Dream style: Soft watercolor paintings that bleed into each other. Use when the user says /video-style25, \"style 25\", \"Watercolor Dream style\", or asks to edit a video with this look."
 ---
 
-# /video-style25: Teleport Clone
+# /video-style25: Watercolor Dream
 
 **Group:** AI-generated looks
 
-Every sentence you're in a new place: desert, city, beach. AI places you there, synced to your voice.
+Soft watercolor paintings that bleed into each other.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Bold captions with location cards. |
-| Type | Anton |
-| Palette | `#f9d29d` `#1b263b` `#90e0ef` |
-| Pacing | New location every sentence. |
-| Transitions | Teleport flash with a cyan sweep. |
-| Sound | Teleport zaps, location ambience. |
-| Best for | Travel-style hooks, "I went everywhere so you don't have to". |
+| Captions | Serif italic captions. |
+| Type | Playfair Display Italic |
+| Palette | `#f7b2c4` `#a9d6f5` `#c8eac0` `#fdf6ec` |
+| Pacing | Slow and gentle. |
+| Transitions | Paint-bleed dissolves. |
+| Sound | Piano, ambient. |
+| Best for | Wellness, poetry, reflective or emotional content. |
 
-**Needs:** Clear footage of you plus AI video with lip-sync (Higgsfield is connected).
+**Needs:** AI image or video generation (Higgsfield is already connected to your account; it uses your credits) plus your script or voiceover.
 
-**Watch out:** Jaw-dropping when done well. The most technically demanding style here: needs AI video with lip-sync.
+**Watch out:** Beautiful and calming. Low energy; weak hook unless the first line is strong.
 
 
 ## How to apply it
@@ -48,4 +50,4 @@ Every sentence you're in a new place: desert, city, beach. AI places you there, 
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/pycodebr/heditor (teletransporte style)
+- https://github.com/su6osec/faceless-shorts (watercolor style)

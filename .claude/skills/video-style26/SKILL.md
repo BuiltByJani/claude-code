@@ -1,47 +1,41 @@
 ---
 name: video-style26
-description: "Edit a video in the Elite Signature style: You cut out on a clean grey studio, a small headline on top, one giant gradient word behind you. Use when the user says /video-style26, \"style 26\", \"Elite Signature style\", or asks to edit a video with this look."
+description: "Edit a video in the Anamorphic Epic style: Blockbuster teal-and-orange color grade with letterbox bars. Use when the user says /video-style26, \"style 26\", \"Anamorphic Epic style\", or asks to edit a video with this look."
 ---
 
-# /video-style26: Elite Signature
+# /video-style26: Anamorphic Epic
 
-**Group:** Text and depth
+**Group:** AI-generated looks
 
-You cut out on a clean grey studio, a small headline on top, one giant gradient word behind you.
+Blockbuster teal-and-orange color grade with letterbox bars.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Small tight headline (Inter ExtraBold) over one giant word in a dark-brown-to-rust gradient that sits behind your head and shoulders. No running captions on the hook frame. |
-| Type | Inter Black, tight −7% tracking |
-| Palette | `#d6d6d6` `#141414` `#2a0a02` `#7a230b` `#e2471c` |
-| Pacing | Hold the hero frame 1.5–2 s, then switch to clean captions. New giant word at each section. |
-| Transitions | Giant word rises from behind you; soft cut to the next word. |
-| Sound | Low sub-boom when the word lands, minimal bed. |
-| Best for | Personal brand, offers, authority posts, premium positioning. |
+| Captions | Clean serif captions. |
+| Type | Cinzel |
+| Palette | `#0f4c5c` `#e36414` `#000000` |
+| Pacing | Slow, cinematic holds. |
+| Transitions | Lens flares, fades to black. |
+| Sound | Epic orchestral. |
+| Best for | Travel, transformations, launches, "movie trailer of my life". |
 
-**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
+**Needs:** Your footage graded, or AI scenes for faceless versions.
 
-**Watch out:** The most premium-looking style on this board and it works as both the hook and the cover. Needs a clean background and a good cutout, or the edges look cheap.
+**Watch out:** Makes anything look like a movie. Common look; it's the grade, not the idea, so the story has to carry it.
 
-## Filming rule: white wall
-
-This style cuts you out of the background. **Record in front of a plain white (or very light) wall**, about 1–1.5 m in front of it, with even, soft light on your face and no shadows on the wall. Wear something that contrasts with the wall (not white). Phone on a tripod, exposure and focus locked, HDR Video off. A busy room makes the cut-out edges look cheap. Say this in the filming notes before the user films, never after.
 
 ## How to apply it
 
-1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
-2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
-3. Build captions to the spec above (font, size, colors, animation, position).
-4. Add the motion moves from Pacing and Transitions at the moments the spec names.
-5. Add sound from the Sound line, then mix to the audio rule.
-6. Render and run the QA checklist.
-
-**Ways to produce it, best to simplest:**
-- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
-- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
-- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
+1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
+2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
+3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
+4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
+5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
+6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
 
 ## Rules for every edit (all styles)
 
@@ -56,6 +50,4 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/Rythamo8055/kinetic-typography-kit (text behind subject)
-- https://github.com/thisisfaizi/Video-Editing-Skill (captions behind the person)
-- https://github.com/yassinebssl/claude-code-edits (TextBehind)
+- https://github.com/su6osec/faceless-shorts (teal_orange / anamorphic_epic)

@@ -1,29 +1,31 @@
 ---
 name: video-style43
-description: "Edit a video in the Poster Color-Block style: Solid color fields that change every beat and giant cropped words slamming the edge of the frame. Use when the user says /video-style43, \"style 43\", \"Poster Color-Block style\", or asks to edit a video with this look."
+description: "Edit a video in the Face-Cam Breakout style: Your shot drops into a rounded panel at the bottom, your head breaks out of the frame, and a headline builds above. Use when the user says /video-style43, \"style 43\", \"Face-Cam Breakout style\", or asks to edit a video with this look."
 ---
 
-# /video-style43: Poster Color-Block
+# /video-style43: Face-Cam Breakout
 
-**Group:** Full caption and edit looks
+**Group:** Layouts
 
-Solid color fields that change every beat and giant cropped words slamming the edge of the frame.
+Your shot drops into a rounded panel at the bottom, your head breaks out of the frame, and a headline builds above.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Giant cropped word in white, blended over the colors. |
-| Type | Anton |
-| Palette | `#ff5a1f` `#1f4bff` `#ffd400` `#ffffff` |
-| Pacing | Color change every beat. |
-| Transitions | Block wipes, edge slams. |
-| Sound | Punchy drums. |
-| Best for | Music, events, launches, bold opinions. |
+| Captions | Bold headline in the top half; captions inside the panel. |
+| Type | Inter Black |
+| Palette | `#f2ede4` `#141414` `#ff8a3d` |
+| Pacing | Layout holds; headline changes per section. |
+| Transitions | Panel drop, headline rise. |
+| Sound | Soft pop on each headline. |
+| Best for | Explainers, news, "here's what happened", commentary. |
 
 **Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
 
-**Watch out:** Loud and very shareable. Clashes with a calm or luxury brand.
+**Watch out:** The most readable creator layout, proven on big educational channels. Needs a cutout for the head breakout.
 
 ## Filming rule: white wall
 
@@ -56,4 +58,4 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/bangtutorial/bang-motion (Poster color-block direction)
+- https://github.com/yassinebssl/claude-code-edits (Kallaway / FaceCam layouts)

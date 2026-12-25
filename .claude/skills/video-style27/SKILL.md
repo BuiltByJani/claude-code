@@ -1,29 +1,31 @@
 ---
 name: video-style27
-description: "Edit a video in the Multi-Plane Type style: A big slow word drifts behind you, a small fast word zips in front, and a label tracks your hand. Use when the user says /video-style27, \"style 27\", \"Multi-Plane Type style\", or asks to edit a video with this look."
+description: "Edit a video in the Hologram style: You appear as a flickering holographic projection. Use when the user says /video-style27, \"style 27\", \"Hologram style\", or asks to edit a video with this look."
 ---
 
-# /video-style27: Multi-Plane Type
+# /video-style27: Hologram
 
-**Group:** Text and depth
+**Group:** AI-generated looks
 
-A big slow word drifts behind you, a small fast word zips in front, and a label tracks your hand.
+You appear as a flickering holographic projection.
+
+Approved on the Video Style Board.
 
 ## Spec
 
 | | |
 |---|---|
-| Captions | Three layers: huge faded word behind, punchy accent word in front, tiny tracked tag. |
-| Type | Anton + Inter + mono tag |
-| Palette | `#ffffff` `#ff8a3d` `#1f222a` |
-| Pacing | Background word drifts the whole shot; front word zips in on the keyword. |
-| Transitions | Parallax slides. |
-| Sound | Whoosh on the front word. |
-| Best for | Hooks, title moments, "3 things" lists. |
+| Captions | Typed monospace captions. |
+| Type | JetBrains Mono |
+| Palette | `#020b14` `#55ffff` `#00aaaa` |
+| Pacing | Steady, with flicker glitches. |
+| Transitions | Hologram flicker on/off. |
+| Sound | Sci-fi hum, data blips. |
+| Best for | AI and tech topics, futuristic announcements. |
 
-**Needs:** Footage of you with a clean background (a plain wall or seamless is best) so you can be cut out. A person-cutout tool runs on it. Record on a plain white wall.
+**Needs:** Footage with background removal, or AI scenes. Record on a plain white wall.
 
-**Watch out:** Looks like real motion design and gives depth to a flat talking head. Needs a cutout and careful timing.
+**Watch out:** Cool, futuristic hook. A novelty for one-off posts.
 
 ## Filming rule: white wall
 
@@ -31,17 +33,12 @@ This style cuts you out of the background. **Record in front of a plain white (o
 
 ## How to apply it
 
-1. Get the footage (uploaded file or direct download link). Transcribe with word-level timestamps.
-2. Rough cut: remove silences over 0.25 s, false starts and repeated takes. Keep the creator's best take of each line.
-3. Build captions to the spec above (font, size, colors, animation, position).
-4. Add the motion moves from Pacing and Transitions at the moments the spec names.
-5. Add sound from the Sound line, then mix to the audio rule.
-6. Render and run the QA checklist.
-
-**Ways to produce it, best to simplest:**
-- **Automated render here:** Remotion or HyperFrames composition built from the spec. This needs the footage file in this session.
-- **Connected editors:** Eddie AI or AI Producer by OpusClip (OpusClip's own connector needs its Pro plan or higher).
-- **Manual (CapCut / Premiere):** give the user a step-by-step list with exact font, size, hex colors, animation preset names and timings.
+1. **Script first.** Use the creator's own script or voiceover. Don't write new lines in their name unless they ask; if they do, write in their voice and show it for approval.
+2. **Shot list.** One visual per sentence or beat (about 2–3 s each). Write a generation prompt per shot that locks the look: the palette and style words above, the same character description in every prompt, 9:16.
+3. **Confirm cost before generating.** AI generation uses the user's credits (Higgsfield is connected; ElevenLabs and OpenArt can also generate). Tell the user the number of shots and the estimated cost, and get a yes before the first generation.
+4. Generate. Keep the character consistent: reuse the same reference image or character sheet for every shot.
+5. Assemble the shots on the voiceover, add captions and transitions to the spec, add sound, run the QA checklist.
+6. If the look uses the creator's face (reveal, teleport), show the result is AI where it would otherwise mislead viewers.
 
 ## Rules for every edit (all styles)
 
@@ -56,4 +53,4 @@ This style cuts you out of the background. **Record in front of a plain white (o
 ## Sources
 
 Spec derived from these open-source projects (patterns only; no code or assets copied):
-- https://github.com/Rythamo8055/kinetic-typography-kit (multi-plane + tracking)
+- https://github.com/su6osec/faceless-shorts (hologram style)
