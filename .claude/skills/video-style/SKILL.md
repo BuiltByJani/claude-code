@@ -45,6 +45,7 @@ description: "Menu of the creator's 71 saved video editing styles (/video-style1
 
 | Command | Style | What it does | White wall |
 |---|---|---|---|
+| /video-style15 | Split-Screen Triptych | Three versions side by side: before / during / after, or three angles. |  |
 | /video-style43 | Face-Cam Breakout | Your shot drops into a rounded panel at the bottom, your head breaks out of the frame, and a headline builds above. | Yes |
 | /video-style44 | Over-the-Shoulder Before/After | The camera pushes over each shoulder while BEFORE and AFTER cards pop behind you. | Yes |
 | /video-style45 | Glass Graph | A frosted-glass card floats at chest height; your number counts up and the line draws. |  |
@@ -57,8 +58,6 @@ description: "Menu of the creator's 71 saved video editing styles (/video-style1
 | /video-style12 | Whip-Pan Transitions | A fast blurred swipe hides the cut into a new scene. |  |
 | /video-style13 | Glitch / RGB Split | Digital glitches, color splits and jitter on the beat. |  |
 | /video-style14 | Mask Transition | Something passes in front of the lens (a pole, a person, your hand) and reveals a new scene. |  |
-| /video-style15 | Split-Screen Triptych | Three versions side by side: before / during / after, or three angles. |  |
-| /video-style20 | Isometric Build | A miniature isometric world lights up piece by piece as you talk. |  |
 | /video-style48 | Zoom Grid | Pull back to a wall of your moments, glide across, then dive into another clip. |  |
 | /video-style61 | Speed Ramp | Footage slows to a crawl, then snaps to fast motion on the beat. |  |
 | /video-style68 | Billboard Pull-Back | The camera pulls back to reveal your video playing on a city billboard at night. |  |
@@ -92,6 +91,7 @@ description: "Menu of the creator's 71 saved video editing styles (/video-style1
 
 | Command | Style | What it does | White wall |
 |---|---|---|---|
+| /video-style20 | Isometric Build | A miniature isometric world lights up piece by piece as you talk. |  |
 | /video-style21 | Hand-Painted Anime | Your scenes turned into cel-shaded anime with painted skies and speed lines. |  |
 | /video-style22 | Claymation | Everything looks hand-sculpted from clay, with a slightly choppy stop-motion feel. |  |
 | /video-style23 | 3D Animated Short | Pixar-style 3D characters acting out the story while you narrate. |  |
