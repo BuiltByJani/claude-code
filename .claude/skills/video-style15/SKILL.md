@@ -5,7 +5,7 @@ description: "Edit a video in the Split-Screen Triptych style: Three versions si
 
 # /video-style15: Split-Screen Triptych
 
-**Group:** Camera moves and transitions
+**Group:** Layouts
 
 Three versions side by side: before / during / after, or three angles.
 

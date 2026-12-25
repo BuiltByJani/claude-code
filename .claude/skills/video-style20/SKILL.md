@@ -5,7 +5,7 @@ description: "Edit a video in the Isometric Build style: A miniature isometric w
 
 # /video-style20: Isometric Build
 
-**Group:** Camera moves and transitions
+**Group:** AI-generated looks
 
 A miniature isometric world lights up piece by piece as you talk.
 
