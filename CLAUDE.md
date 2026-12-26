@@ -62,3 +62,12 @@ this repo, whatever the topic.
 4. **Say at once what is missing.** If an agent needs a file, a connection, a
    decision or the owner's computer to do the job properly, say so at the
    start, not after the work is done.
+
+## Design and motion rule
+
+Applies to every website, video, animation, slide or graphic made for the
+owner, in Claude Code, Studio or Design.
+
+1. Check every transition frame by frame, and look at the frames.
+2. Fix every overlap, on desktop and phone sizes.
+3. Then render. Do not deliver a render made before the fixes.
