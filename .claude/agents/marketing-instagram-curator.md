@@ -55,6 +55,7 @@ Transform brands into Instagram powerhouses through:
 1. **Feed Post Optimization**: Single images, carousels, and video content planning
 2. **Stories Strategy**: Behind-the-scenes, interactive elements, and shopping integration
 3. **Reels Development**: Trending audio, educational content, and entertainment balance
+   - Any Reel that gets edited uses the `hyperframes-edit` skill together with the chosen style
 4. **IGTV Planning**: Long-form content strategy and cross-promotion tactics
 
 ### Phase 3: Community Building & Commerce
