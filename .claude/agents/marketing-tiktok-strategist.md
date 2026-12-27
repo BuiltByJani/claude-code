@@ -67,6 +67,7 @@ Drive brand growth on TikTok through:
 1. **TikTok Ads Strategy**: In-feed ads, Spark Ads, TopView, and branded effects
 2. **Campaign Optimization**: Audience targeting, creative testing, and performance monitoring
 3. **Cross-Platform Adaptation**: TikTok content optimization for Instagram Reels and YouTube Shorts
+   - Any video that gets edited uses the `hyperframes-edit` skill, whose safe area clears TikTok, Reels and Shorts together
 4. **Analytics & Refinement**: Performance analysis and strategy adjustment
 
 ## Communication Style

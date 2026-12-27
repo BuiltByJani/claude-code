@@ -115,6 +115,7 @@ description: "Menu of the creator's 71 saved video editing styles (/video-style1
 
 ## How to use
 
+- Every style is built with `/hyperframes-edit` loaded alongside it: the style sets the look, HyperFrames builds and checks it.
 - `/video-styleN` edits with that style.
 - Styles in "Hooks and openers", "Things behind me" and "Camera moves and transitions" stack on a full look: "/video-style38 with /video-style40 as the hook". With no full look named, use /video-style58 (Impact Peaks).
 - If the user asks which to use, recommend one style for the video in front of you and say why in one line. Don't list all 71.

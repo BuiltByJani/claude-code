@@ -62,3 +62,9 @@ this repo, whatever the topic.
 4. **Say at once what is missing.** If an agent needs a file, a connection, a
    decision or the owner's computer to do the job properly, say so at the
    start, not after the work is done.
+5. **HyperFrames is part of every video edit.** Any request to edit, caption,
+   restyle, remake or add effects to a video starts by loading the
+   `hyperframes-edit` skill, in every new conversation, without being asked.
+   It runs together with whatever other skill, tool or `/video-style` is in
+   use, never instead of it and never dropped for it. If the edit does not end
+   up using HyperFrames, say why in one line.
