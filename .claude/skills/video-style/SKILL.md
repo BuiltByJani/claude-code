@@ -1,11 +1,11 @@
 ---
 name: video-style
-description: "Menu of the creator's 71 saved video editing styles (/video-style1 to /video-style71), grouped as hooks, text and depth, things behind me, layouts, camera moves, caption looks and AI looks. Use when the user types /video-style with no number, asks which styles exist, or asks which style fits a video."
+description: "Menu of the creator's 72 saved video editing styles (/video-style1 to /video-style72), grouped as hooks, text and depth, things behind me, layouts, camera moves, caption looks and AI looks. Use when the user types /video-style with no number, asks which styles exist, or asks which style fits a video."
 ---
 
 # /video-style: style menu
 
-71 styles. The numbers match the creator's Mac (studio, playbook, weekly plans): 1 to 56 are the Mac list, 57 to 71 are the styles she approved on the Video Style Board that the Mac list did not have.
+72 styles. The numbers match the creator's Mac (studio, playbook, weekly plans): 1 to 56 are the Mac list, 57 to 71 are the styles she approved on the Video Style Board that the Mac list did not have. 72 was reverse engineered from a reference Reel and is not on the board yet.
 
 ### Hooks and openers
 
@@ -50,6 +50,7 @@ description: "Menu of the creator's 71 saved video editing styles (/video-style1
 | /video-style44 | Over-the-Shoulder Before/After | The camera pushes over each shoulder while BEFORE and AFTER cards pop behind you. | Yes |
 | /video-style45 | Glass Graph | A frosted-glass card floats at chest height; your number counts up and the line draws. |  |
 | /video-style47 | Liquid Glass Creator | Apple liquid-glass UI, a Dynamic-Island pill that morphs, and caption pills colored from your outfit. |  |
+| /video-style72 | Laptop Tour | One laptop by a window, a serif line above it, and your real product playing on the screen. For selling dashboards and apps. |  |
 
 ### Camera moves and transitions
 
@@ -118,7 +119,7 @@ description: "Menu of the creator's 71 saved video editing styles (/video-style1
 - Every style is built with `/hyperframes-edit` loaded alongside it: the style sets the look, HyperFrames builds and checks it.
 - `/video-styleN` edits with that style.
 - Styles in "Hooks and openers", "Things behind me" and "Camera moves and transitions" stack on a full look: "/video-style38 with /video-style40 as the hook". With no full look named, use /video-style58 (Impact Peaks).
-- If the user asks which to use, recommend one style for the video in front of you and say why in one line. Don't list all 71.
+- If the user asks which to use, recommend one style for the video in front of you and say why in one line. Don't list all 72.
 - **White wall:** any style marked "Yes" needs the user filmed in front of a plain white wall. Say so in the filming notes before they film.
 - Code-built visual hooks (Orbit 360, Vanish, Sticker Peel) live in the creator's `visual-hooks/` kit; their paste-ready edit prompts are on the Notion page "Video Style Board: every /video-style command".
 
