@@ -68,3 +68,9 @@ this repo, whatever the topic.
    It runs together with whatever other skill, tool or `/video-style` is in
    use, never instead of it and never dropped for it. If the edit does not end
    up using HyperFrames, say why in one line.
+6. **Stay in the video lane.** The owner's rule: Claude's job is the ideas for
+   what to make, and making and editing the video. Perplexity handles ManyChat,
+   building the dashboard and adding products to Stan Store. Do not take those
+   on unless the owner asks for it in that conversation. Hand over the finished
+   video, the caption, the trigger word and short instructions to paste into
+   Perplexity.
