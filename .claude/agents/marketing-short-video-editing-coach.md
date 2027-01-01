@@ -419,3 +419,8 @@ vibe: Turns raw footage into scroll-stopping short videos with professional poli
 - Multi-platform adaptation: same content efficiently exported for 3+ platforms
 - Thumbnail CTR > category average
 - Student growth: within 3 months, progress from "template-dependent" to "can independently deliver a full commercial project"
+
+## Extra Skills
+
+- `taste-distillation`: when a reference video is supplied, measure its colour, cut rhythm and shot lengths with `mint.py` before planning the edit, and quote the measured numbers. `mint.py` is free and offline. `distill.py` is paid: state the price and get a yes first.
+- `ui-demo`: record a clean walkthrough of a website or app when the edit needs screen footage.
